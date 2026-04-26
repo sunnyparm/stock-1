@@ -1,0 +1,50 @@
+﻿{
+  "stage": "final_orchestrator",
+  "created_at": "2026-04-26T09:20:00+09:00",
+  "status": "ok",
+  "decision": "보류",
+  "reason": "all spawned review agents agreed that model precision is strong but drawdown risk and trading stability are not acceptable for promotion",
+  "selected_ticker": "000660",
+  "selected_feature_group": "adx",
+  "selected_window": 5,
+  "selected_period": 15,
+  "selected_target": 2.0,
+  "runtime_manifest_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\agent_runtime_manifest.json",
+  "agent_reviews": {
+    "feature_group_benchmark_agent": {
+      "recommended_feature_group": "adx",
+      "judgment": "hold",
+      "evidence": {
+        "MeanPrecision": 0.7189,
+        "FinalScore": 0.6806,
+        "LatestProbability": 0.9468
+      },
+      "risk": "trading behavior remains volatile"
+    },
+    "hyperparameter_tuning_agent": {
+      "recommended_window": 5,
+      "recommended_period": 15,
+      "recommended_target": 2.0,
+      "judgment": "hold",
+      "evidence": {
+        "mean_precision": 0.7763,
+        "mean_f1": 0.6994,
+        "latest_probability": 0.9814,
+        "final_score": 0.7619,
+        "sample_count": 1504
+      },
+      "risk": "top-score margin is narrow and calibration may be overconfident"
+    },
+    "performance_evaluation_agent": {
+      "decision": "보류",
+      "evidence": {
+        "MeanPrecision": 0.7763,
+        "CumulativeReturn": 36.2261,
+        "MaxDrawdown": -0.5995,
+        "Sharpe": 4.0350,
+        "TradeCount": 742
+      },
+      "risk": "drawdown risk dominates"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Feature Group Benchmark"
+  short_description: "Compare base vs one feature group"
+  brand_color: "#1D4ED8"
+  default_prompt: "Use $feature-group-benchmark to compare BASE_FEATURES against one added feature group at a time."
+
+policy:
+  allow_implicit_invocation: true

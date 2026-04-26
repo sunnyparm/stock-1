@@ -1,0 +1,56 @@
+{
+  "stage": "candidate_selection",
+  "created_at": "2026-04-26T08:50:27.549486+00:00",
+  "status": "ok",
+  "selected_ticker": "000660",
+  "selected_row": {
+    "window": 20.0,
+    "period": 15.0,
+    "target": 2.0,
+    "mean_precision": 0.7392292287032172,
+    "mean_recall": 0.468087334330332,
+    "mean_f1": 0.4704089823991738,
+    "mean_pred_positive_rate": 0.4690909090909091,
+    "mean_actual_positive_rate": 0.7363636363636364,
+    "latest_probability": 0.9565147161483764,
+    "final_score": 0.707083635861641,
+    "sample_count": 1496.0,
+    "Ticker": "000660",
+    "output_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\detail_validation_000660.csv",
+    "output_meta": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\detail_validation_000660_meta.json"
+  },
+  "candidate_table": [
+    {
+      "window": 20.0,
+      "period": 15.0,
+      "target": 2.0,
+      "mean_precision": 0.7392292287032172,
+      "mean_recall": 0.468087334330332,
+      "mean_f1": 0.4704089823991738,
+      "mean_pred_positive_rate": 0.4690909090909091,
+      "mean_actual_positive_rate": 0.7363636363636364,
+      "latest_probability": 0.9565147161483764,
+      "final_score": 0.707083635861641,
+      "sample_count": 1496.0,
+      "Ticker": "000660",
+      "output_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\detail_validation_000660.csv",
+      "output_meta": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\detail_validation_000660_meta.json"
+    },
+    {
+      "window": 20.0,
+      "period": 15.0,
+      "target": 2.0,
+      "mean_precision": 0.6234648436140973,
+      "mean_recall": 0.7615936067693031,
+      "mean_f1": 0.6294618382619337,
+      "mean_pred_positive_rate": 0.7572727272727272,
+      "mean_actual_positive_rate": 0.6109090909090908,
+      "latest_probability": 0.8630709648132324,
+      "final_score": 0.53809440410515,
+      "sample_count": 1496.0,
+      "Ticker": "005935",
+      "output_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\detail_validation_005935.csv",
+      "output_meta": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_agent_runtime_check\\detail_validation_005935_meta.json"
+    }
+  ]
+}

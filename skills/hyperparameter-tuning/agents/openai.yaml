@@ -1,0 +1,8 @@
+interface:
+  display_name: "Hyperparameter Tuning"
+  short_description: "Tune time-series model and strategy params"
+  brand_color: "#B45309"
+  default_prompt: "Use $hyperparameter-tuning to tune stock-model hyperparameters with time-series validation."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Backtesting"
+  short_description: "Simulate stock signals as trades"
+  brand_color: "#7C3AED"
+  default_prompt: "Use $backtesting to convert stock prediction signals into entry and exit trade simulations."
+
+policy:
+  allow_implicit_invocation: true

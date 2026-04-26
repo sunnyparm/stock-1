@@ -1,0 +1,8 @@
+interface:
+  display_name: "Performance Evaluation"
+  short_description: "Interpret model and trading results"
+  brand_color: "#BE185D"
+  default_prompt: "Use $performance-evaluation to interpret stock-model metrics together with backtest results."
+
+policy:
+  allow_implicit_invocation: true
