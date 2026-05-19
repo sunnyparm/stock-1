@@ -1,0 +1,16 @@
+{
+  "Code": "028260",
+  "Name": "삼성물산",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4595013037809649,
+  "MeanRecall": 0.07485932712043483,
+  "MeanF1": 0.11031878695747879,
+  "LatestProbability": 0.36977607011795044,
+  "FinalScore": 0.1699125863261997,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

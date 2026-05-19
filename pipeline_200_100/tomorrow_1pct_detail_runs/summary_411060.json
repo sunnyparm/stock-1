@@ -1,0 +1,16 @@
+{
+  "Code": "411060",
+  "Name": "ACE KRX금현물",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2,
+  "MeanRecall": 0.00909090909090909,
+  "MeanF1": 0.017391304347826087,
+  "LatestProbability": 0.3197647035121918,
+  "FinalScore": 0.06395294070243836,
+  "SampleCount": 1020,
+  "Rows": 1070,
+  "Status": "ok",
+  "Error": null
+}

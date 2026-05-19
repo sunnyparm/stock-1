@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+011070,bollinger,0.7353875117115045,0.758478017262331,0.7141224900157226,0.9758437871932985,0.7176233344832106,813,0.4108241082410824,0.1368791781645729,0.6322172505255175,-0.7921418208703104,0.991894564696626,보류,both model and trading metrics need improvement

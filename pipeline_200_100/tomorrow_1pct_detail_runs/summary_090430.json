@@ -1,0 +1,16 @@
+{
+  "Code": "090430",
+  "Name": "아모레퍼시픽",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.339772030651341,
+  "MeanRecall": 0.14842807465758284,
+  "MeanF1": 0.20049278122183342,
+  "LatestProbability": 0.24238988757133484,
+  "FinalScore": 0.08235730430946267,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "022100",
+  "Name": "포스코DX",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.34809523809523807,
+  "MeanRecall": 0.09716599331057162,
+  "MeanF1": 0.13293859649122805,
+  "LatestProbability": 0.5572878122329712,
+  "FinalScore": 0.19398923368681043,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

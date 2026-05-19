@@ -1,0 +1,16 @@
+{
+  "Code": "375500",
+  "Name": "DL이앤씨",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2677703984819734,
+  "MeanRecall": 0.20891067151690068,
+  "MeanF1": 0.19367580185370714,
+  "LatestProbability": 0.523219883441925,
+  "FinalScore": 0.14010279668293596,
+  "SampleCount": 1266,
+  "Rows": 1291,
+  "Status": "ok",
+  "Error": null
+}

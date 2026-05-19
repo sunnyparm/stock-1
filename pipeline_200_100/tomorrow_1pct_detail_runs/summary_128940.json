@@ -1,0 +1,16 @@
+{
+  "Code": "128940",
+  "Name": "한미약품",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.19628019323671497,
+  "MeanRecall": 0.03631434478892106,
+  "MeanF1": 0.059093718152541684,
+  "LatestProbability": 0.6552051901817322,
+  "FinalScore": 0.12860380133856897,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

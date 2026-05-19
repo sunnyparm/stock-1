@@ -1,0 +1,16 @@
+{
+  "Code": "005387",
+  "Name": "현대차2우B",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6252750405978527,
+  "MeanRecall": 0.4458631854524608,
+  "MeanF1": 0.49797152785534626,
+  "LatestProbability": 0.9548453688621521,
+  "FinalScore": 0.5970409767799537,
+  "SampleCount": 1514,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

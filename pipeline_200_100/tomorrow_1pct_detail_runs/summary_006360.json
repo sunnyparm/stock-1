@@ -1,0 +1,16 @@
+{
+  "Code": "006360",
+  "Name": "GS건설",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.29680082559339527,
+  "MeanRecall": 0.13168062059780267,
+  "MeanF1": 0.14269579086055056,
+  "LatestProbability": 0.593100368976593,
+  "FinalScore": 0.17603267917200016,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "133690",
+  "Name": "TIGER 미국나스닥100",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.5237393690405876,
+  "MeanRecall": 0.3621785337019438,
+  "MeanF1": 0.4097862499984356,
+  "LatestProbability": 0.4650748074054718,
+  "FinalScore": 0.2435779861872146,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

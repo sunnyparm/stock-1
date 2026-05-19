@@ -1,0 +1,16 @@
+{
+  "Code": "009540",
+  "Name": "HD한국조선해양",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3998196248196248,
+  "MeanRecall": 0.13780148376639606,
+  "MeanF1": 0.16220358251683653,
+  "LatestProbability": 0.2438008189201355,
+  "FinalScore": 0.09747635195136586,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

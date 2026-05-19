@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T21:23:32.184000+00:00",
+  "status": "ok",
+  "ticker": "005935",
+  "feature_group": "macd",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\005935\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\005935\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\005935\\evaluation_report.csv",
+  "report": {
+    "Code": "005935",
+    "FeatureGroup": "macd",
+    "MeanPrecision": 0.6152333370919384,
+    "MeanRecall": 0.7604818448496077,
+    "MeanF1": 0.6372500461909717,
+    "LatestProbability": 0.9723169207572936,
+    "FinalScore": 0.5982017838684677,
+    "TradeCount": 846,
+    "WinRate": 0.3853427895981087,
+    "AvgTradeReturn": 0.0484842098995392,
+    "CumulativeReturn": 0.0912540494446629,
+    "MaxDrawdown": -0.8639744009628714,
+    "Sharpe": 0.5087432300170999,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

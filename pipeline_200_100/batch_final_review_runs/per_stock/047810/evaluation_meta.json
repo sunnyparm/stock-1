@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T12:15:59.911994+00:00",
+  "status": "ok",
+  "ticker": "047810",
+  "feature_group": "base",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\047810\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\047810\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\047810\\evaluation_report.csv",
+  "report": {
+    "Code": "047810",
+    "FeatureGroup": "base",
+    "MeanPrecision": 0.7085487741964426,
+    "MeanRecall": 0.5173380405456127,
+    "MeanF1": 0.4742852664681974,
+    "LatestProbability": 0.928246796131134,
+    "FinalScore": 0.6577081295504902,
+    "TradeCount": 543,
+    "WinRate": 0.4162062615101289,
+    "AvgTradeReturn": 0.1551653931001689,
+    "CumulativeReturn": 0.7432792801140606,
+    "MaxDrawdown": -0.5843702824710086,
+    "Sharpe": 1.107785974441378,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

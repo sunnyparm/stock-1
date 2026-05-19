@@ -1,0 +1,16 @@
+{
+  "Code": "316140",
+  "Name": "우리금융지주",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.49914699268798596,
+  "MeanRecall": 0.2642109054952202,
+  "MeanF1": 0.3057599013707108,
+  "LatestProbability": 0.4878072738647461,
+  "FinalScore": 0.24348753376091278,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

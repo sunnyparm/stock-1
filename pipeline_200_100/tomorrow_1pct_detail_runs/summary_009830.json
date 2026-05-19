@@ -1,0 +1,16 @@
+{
+  "Code": "009830",
+  "Name": "한화솔루션",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.39186652401755373,
+  "MeanRecall": 0.38686772527190405,
+  "MeanF1": 0.29488220815353194,
+  "LatestProbability": 0.4766467809677124,
+  "FinalScore": 0.18678191724197374,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

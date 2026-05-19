@@ -1,0 +1,16 @@
+{
+  "Code": "003230",
+  "Name": "삼양식품",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7715283267457181,
+  "MeanRecall": 0.6465854978354978,
+  "MeanF1": 0.6531312454537745,
+  "LatestProbability": 0.9225676655769348,
+  "FinalScore": 0.7117870873322758,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,15 @@
+﻿Ticker,FeatureGroup,AddedColumns,FeatureCount
+402340,base,,5
+402340,gap,Gap,6
+402340,log_return,LogReturn,6
+402340,ema,EMA20,6
+402340,rsi,RSI14,6
+402340,macd,"MACD, MACDSignal, MACDHist",8
+402340,sma,"SMA5, SMA20, SMA60",8
+402340,bollinger,"BBMid, BBUpper, BBLower, BBWidth",9
+402340,atr,ATR14,6
+402340,cci,CCI20,6
+402340,adx,"PlusDI14, MinusDI14, ADX14",8
+402340,stochastic,"StochK14, StochD3",7
+402340,momentum,Momentum10,6
+402340,rolling_correlation,RollingCorr20,6

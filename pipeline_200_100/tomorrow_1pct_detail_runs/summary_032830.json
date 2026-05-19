@@ -1,0 +1,16 @@
+{
+  "Code": "032830",
+  "Name": "삼성생명",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.31679182311222365,
+  "MeanRecall": 0.07352713178294575,
+  "MeanF1": 0.1061866203971467,
+  "LatestProbability": 0.5341079235076904,
+  "FinalScore": 0.16920102282668534,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

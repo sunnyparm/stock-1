@@ -1,0 +1,16 @@
+{
+  "Code": "102110",
+  "Name": "TIGER 200",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6770113172270367,
+  "MeanRecall": 0.5621916899470115,
+  "MeanF1": 0.46608270195533874,
+  "LatestProbability": 0.9714071750640869,
+  "FinalScore": 0.657653651153932,
+  "SampleCount": 1499,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

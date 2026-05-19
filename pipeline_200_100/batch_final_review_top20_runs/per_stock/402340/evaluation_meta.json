@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-05-03T11:34:56.103711+00:00",
+  "status": "ok",
+  "ticker": "402340",
+  "feature_group": "adx",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\402340\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\402340\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\402340\\evaluation_report.csv",
+  "report": {
+    "Code": "402340",
+    "FeatureGroup": "adx",
+    "MeanPrecision": 0.8880017226528855,
+    "MeanRecall": 0.610531936020173,
+    "MeanF1": 0.6645173061090663,
+    "LatestProbability": 0.9951958060264589,
+    "FinalScore": 0.8837355901284222,
+    "TradeCount": 384,
+    "WinRate": 0.5234375,
+    "AvgTradeReturn": 0.9526676607895554,
+    "CumulativeReturn": 26.934280693488475,
+    "MaxDrawdown": -0.3102497875953249,
+    "Sharpe": 4.5757917740596,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

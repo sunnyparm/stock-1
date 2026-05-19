@@ -1,0 +1,16 @@
+{
+  "Code": "005930",
+  "Name": "삼성전자",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6099451149012445,
+  "MeanRecall": 0.7458186131025122,
+  "MeanF1": 0.6367483680598159,
+  "LatestProbability": 0.9589385986328125,
+  "FinalScore": 0.5848999137263292,
+  "SampleCount": 1497,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

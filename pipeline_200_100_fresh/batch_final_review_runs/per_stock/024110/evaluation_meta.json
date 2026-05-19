@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T21:48:53.508304+00:00",
+  "status": "ok",
+  "ticker": "024110",
+  "feature_group": "bollinger",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\024110\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\024110\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\024110\\evaluation_report.csv",
+  "report": {
+    "Code": "024110",
+    "FeatureGroup": "bollinger",
+    "MeanPrecision": 0.648226229985201,
+    "MeanRecall": 0.3494312777683678,
+    "MeanF1": 0.3146117868229123,
+    "LatestProbability": 0.8442285656929016,
+    "FinalScore": 0.5472511003849232,
+    "TradeCount": 426,
+    "WinRate": 0.5258215962441315,
+    "AvgTradeReturn": 0.4968165013333541,
+    "CumulativeReturn": 5.873247809209745,
+    "MaxDrawdown": -0.3837621799301681,
+    "Sharpe": 3.486042061938454,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

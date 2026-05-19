@@ -1,0 +1,16 @@
+{
+  "Code": "122630",
+  "Name": "KODEX 레버리지",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.5254549330096175,
+  "MeanRecall": 0.5063737399075047,
+  "MeanF1": 0.46642518759497076,
+  "LatestProbability": 0.8218527436256409,
+  "FinalScore": 0.4318465783455815,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

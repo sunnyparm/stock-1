@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T14:56:05.672251+00:00",
+  "status": "ok",
+  "ticker": "012330",
+  "feature_group": "atr",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\012330\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\012330\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\012330\\evaluation_report.csv",
+  "report": {
+    "Code": "012330",
+    "FeatureGroup": "atr",
+    "MeanPrecision": 0.7032367862838682,
+    "MeanRecall": 0.5510713555017109,
+    "MeanF1": 0.5614534756371066,
+    "LatestProbability": 0.8794811367988586,
+    "FinalScore": 0.6184834882397124,
+    "TradeCount": 630,
+    "WinRate": 0.3809523809523809,
+    "AvgTradeReturn": 0.0335070059865085,
+    "CumulativeReturn": -0.1023400813621856,
+    "MaxDrawdown": -0.8804572844792762,
+    "Sharpe": 0.2626749560580187,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

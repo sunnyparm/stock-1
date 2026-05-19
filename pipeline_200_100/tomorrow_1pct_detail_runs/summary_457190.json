@@ -1,0 +1,16 @@
+{
+  "Code": "457190",
+  "Name": "이수스페셜티케미컬",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.576231884057971,
+  "MeanRecall": 0.17039171354960828,
+  "MeanF1": 0.2394474375263697,
+  "LatestProbability": 0.6019080877304077,
+  "FinalScore": 0.34683863142262333,
+  "SampleCount": 671,
+  "Rows": 711,
+  "Status": "ok",
+  "Error": null
+}

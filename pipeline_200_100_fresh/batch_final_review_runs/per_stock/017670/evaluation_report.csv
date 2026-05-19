@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+017670,rsi,0.5448407992360909,0.5162325191973702,0.4903021770292891,0.8891676068305969,0.4844547895604246,560,0.3803571428571428,0.0575022136343737,0.1377514969104531,-0.6580842993352751,0.5162921659802888,추가 검증,trading result is positive but model precision is weak

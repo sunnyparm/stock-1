@@ -1,0 +1,16 @@
+{
+  "Code": "051900",
+  "Name": "LG생활건강",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2198412698412698,
+  "MeanRecall": 0.10559288043050641,
+  "MeanF1": 0.1315044674405585,
+  "LatestProbability": 0.2391374558210373,
+  "FinalScore": 0.052572281954307395,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

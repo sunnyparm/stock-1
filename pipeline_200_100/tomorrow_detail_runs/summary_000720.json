@@ -1,0 +1,16 @@
+{
+  "Code": "000720",
+  "Name": "현대건설",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.43909659232711046,
+  "MeanRecall": 0.31282489301561733,
+  "MeanF1": 0.33526399860270517,
+  "LatestProbability": 0.6274569034576416,
+  "FinalScore": 0.27551418814037115,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

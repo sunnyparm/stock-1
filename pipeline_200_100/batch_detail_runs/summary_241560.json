@@ -1,0 +1,16 @@
+{
+  "Code": "241560",
+  "Name": "두산밥캣",
+  "BestWindow": 20,
+  "BestPeriod": 5,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.5476641706884964,
+  "MeanRecall": 0.5658162086515675,
+  "MeanF1": 0.5354430546888765,
+  "LatestProbability": 0.6815094351768494,
+  "FinalScore": 0.3732382996325148,
+  "SampleCount": 1507,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

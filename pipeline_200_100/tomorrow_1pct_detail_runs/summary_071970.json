@@ -1,0 +1,16 @@
+{
+  "Code": "071970",
+  "Name": "HD현대마린엔진",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.38144555444555445,
+  "MeanRecall": 0.2569067573265865,
+  "MeanF1": 0.23953426918080511,
+  "LatestProbability": 0.166370689868927,
+  "FinalScore": 0.06346136004054224,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

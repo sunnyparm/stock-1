@@ -1,0 +1,16 @@
+{
+  "Code": "006260",
+  "Name": "LS",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.785089605734767,
+  "MeanRecall": 0.5753681685897104,
+  "MeanF1": 0.5964018379196402,
+  "LatestProbability": 0.9608902931213379,
+  "FinalScore": 0.7543849813809959,
+  "SampleCount": 1512,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

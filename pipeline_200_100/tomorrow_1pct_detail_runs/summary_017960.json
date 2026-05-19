@@ -1,0 +1,16 @@
+{
+  "Code": "017960",
+  "Name": "한국카본",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.37234827965461764,
+  "MeanRecall": 0.17802343942959037,
+  "MeanF1": 0.16000284623288877,
+  "LatestProbability": 0.534379243850708,
+  "FinalScore": 0.19897519213094653,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

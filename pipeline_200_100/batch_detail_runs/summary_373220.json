@@ -1,0 +1,16 @@
+{
+  "Code": "373220",
+  "Name": "LG에너지솔루션",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7535997947873131,
+  "MeanRecall": 0.9801793444650586,
+  "MeanF1": 0.8503705429653523,
+  "LatestProbability": 0.926024854183197,
+  "FinalScore": 0.6978521400804089,
+  "SampleCount": 973,
+  "Rows": 1037,
+  "Status": "ok",
+  "Error": null
+}

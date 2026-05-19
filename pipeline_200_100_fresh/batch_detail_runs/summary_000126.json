@@ -1,0 +1,16 @@
+{
+  "Code": "000126",
+  "Name": "삼성에피스홀딩스",
+  "BestWindow": null,
+  "BestPeriod": null,
+  "BestTarget": null,
+  "MeanPrecision": null,
+  "MeanRecall": null,
+  "MeanF1": null,
+  "LatestProbability": null,
+  "FinalScore": null,
+  "SampleCount": 0,
+  "Rows": 0,
+  "Status": "failed",
+  "Error": "stock data is empty"
+}

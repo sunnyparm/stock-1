@@ -1,0 +1,16 @@
+{
+  "Code": "207940",
+  "Name": "삼성바이오로직스",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4629451161688004,
+  "MeanRecall": 0.4602637092317171,
+  "MeanF1": 0.4283941170465993,
+  "LatestProbability": 0.6393441557884216,
+  "FinalScore": 0.29598125447331447,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

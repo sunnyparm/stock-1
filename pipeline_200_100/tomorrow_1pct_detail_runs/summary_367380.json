@@ -1,0 +1,16 @@
+{
+  "Code": "367380",
+  "Name": "ACE 미국나스닥100",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.21538461538461537,
+  "MeanRecall": 0.008724202626641652,
+  "MeanF1": 0.01495457721872816,
+  "LatestProbability": 0.30937764048576355,
+  "FinalScore": 0.06663518410462599,
+  "SampleCount": 1310,
+  "Rows": 1350,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "011070",
+  "Name": "LG이노텍",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7684765571759575,
+  "MeanRecall": 0.7680789156805997,
+  "MeanF1": 0.7305353312102822,
+  "LatestProbability": 0.8574650287628174,
+  "FinalScore": 0.6589417732024333,
+  "SampleCount": 1497,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "051600",
+  "Name": "한전KPS",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3656565656565657,
+  "MeanRecall": 0.06127816627816628,
+  "MeanF1": 0.08931251601073224,
+  "LatestProbability": 0.5181735157966614,
+  "FinalScore": 0.1894735482003954,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

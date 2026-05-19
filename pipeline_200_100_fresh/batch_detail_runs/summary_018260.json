@@ -1,0 +1,16 @@
+{
+  "Code": "018260",
+  "Name": "삼성에스디에스",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.598941831875854,
+  "MeanRecall": 0.7818042006894428,
+  "MeanF1": 0.6691767495113925,
+  "LatestProbability": 0.9352342486381531,
+  "FinalScore": 0.5601509141123734,
+  "SampleCount": 1500,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

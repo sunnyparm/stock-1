@@ -1,0 +1,16 @@
+{
+  "Code": "381180",
+  "Name": "TIGER 미국필라델피아반도체나스닥",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3772893772893773,
+  "MeanRecall": 0.08430273046859765,
+  "MeanF1": 0.11233044037287046,
+  "LatestProbability": 0.5268176794052124,
+  "FinalScore": 0.19876271420782737,
+  "SampleCount": 1215,
+  "Rows": 1240,
+  "Status": "ok",
+  "Error": null
+}

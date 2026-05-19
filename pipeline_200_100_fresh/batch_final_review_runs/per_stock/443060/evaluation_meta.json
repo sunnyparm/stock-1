@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T21:21:32.109332+00:00",
+  "status": "ok",
+  "ticker": "443060",
+  "feature_group": "rolling_correlation",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\443060\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\443060\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\443060\\evaluation_report.csv",
+  "report": {
+    "Code": "443060",
+    "FeatureGroup": "rolling_correlation",
+    "MeanPrecision": 0.8236114200964035,
+    "MeanRecall": 0.8955482576172231,
+    "MeanF1": 0.8242535191734277,
+    "LatestProbability": 0.9739792943000792,
+    "FinalScore": 0.8021804697229813,
+    "TradeCount": 138,
+    "WinRate": 0.4420289855072464,
+    "AvgTradeReturn": 0.033263333007145,
+    "CumulativeReturn": -0.0916140018654131,
+    "MaxDrawdown": -0.4714267734853732,
+    "Sharpe": 0.0864667693326702,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

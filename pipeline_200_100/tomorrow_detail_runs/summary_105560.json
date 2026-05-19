@@ -1,0 +1,16 @@
+{
+  "Code": "105560",
+  "Name": "KB금융",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4763545791376679,
+  "MeanRecall": 0.33532454072277085,
+  "MeanF1": 0.386117155560057,
+  "LatestProbability": 0.4744097888469696,
+  "FinalScore": 0.22598727530498808,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

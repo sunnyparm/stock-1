@@ -1,0 +1,16 @@
+{
+  "Code": "450080",
+  "Name": "에코프로머티",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4246587390065651,
+  "MeanRecall": 0.41062049062049066,
+  "MeanF1": 0.3443045293833792,
+  "LatestProbability": 0.49682652950286865,
+  "FinalScore": 0.2109817275236962,
+  "SampleCount": 571,
+  "Rows": 596,
+  "Status": "ok",
+  "Error": null
+}

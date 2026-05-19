@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T17:06:14.806376+00:00",
+  "status": "ok",
+  "ticker": "001440",
+  "feature_group": "rolling_correlation",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\001440\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\001440\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\001440\\evaluation_report.csv",
+  "report": {
+    "Code": "001440",
+    "FeatureGroup": "rolling_correlation",
+    "MeanPrecision": 0.6726169673085437,
+    "MeanRecall": 0.8409658173275851,
+    "MeanF1": 0.7276515859204447,
+    "LatestProbability": 0.9550013542175292,
+    "FinalScore": 0.6423501146493469,
+    "TradeCount": 926,
+    "WinRate": 0.386609071274298,
+    "AvgTradeReturn": 0.2716530538465292,
+    "CumulativeReturn": 3.7481156316305695,
+    "MaxDrawdown": -0.839291527348389,
+    "Sharpe": 1.7735017651343998,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

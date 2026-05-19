@@ -1,0 +1,16 @@
+{
+  "Code": "001450",
+  "Name": "현대해상",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4839608920491273,
+  "MeanRecall": 0.07141935158984826,
+  "MeanF1": 0.11255007690098169,
+  "LatestProbability": 0.3677517771720886,
+  "FinalScore": 0.1779774781328559,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

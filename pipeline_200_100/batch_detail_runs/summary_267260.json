@@ -1,0 +1,16 @@
+{
+  "Code": "267260",
+  "Name": "HD현대일렉트릭",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 3.0,
+  "MeanPrecision": 0.768652840195665,
+  "MeanRecall": 0.787726392251816,
+  "MeanF1": 0.7605228972107346,
+  "LatestProbability": 0.8928136825561523,
+  "FinalScore": 0.6862637728623374,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

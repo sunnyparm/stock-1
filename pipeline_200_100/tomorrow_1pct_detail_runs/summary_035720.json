@@ -1,0 +1,16 @@
+{
+  "Code": "035720",
+  "Name": "카카오",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3092411870302337,
+  "MeanRecall": 0.10949153697373823,
+  "MeanF1": 0.1537048654739379,
+  "LatestProbability": 0.2706621587276459,
+  "FinalScore": 0.08369988724910274,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

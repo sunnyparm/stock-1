@@ -1,0 +1,16 @@
+{
+  "Code": "487240",
+  "Name": "KODEX AI전력핵심설비",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2846153846153846,
+  "MeanRecall": 0.17961744639376218,
+  "MeanF1": 0.18860249772680882,
+  "LatestProbability": 0.8344175219535828,
+  "FinalScore": 0.2374880639406351,
+  "SampleCount": 410,
+  "Rows": 440,
+  "Status": "ok",
+  "Error": null
+}

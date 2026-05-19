@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T17:38:10.452301+00:00",
+  "status": "ok",
+  "ticker": "000720",
+  "feature_group": "stochastic",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\000720\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\000720\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\000720\\evaluation_report.csv",
+  "report": {
+    "Code": "000720",
+    "FeatureGroup": "stochastic",
+    "MeanPrecision": 0.7197429902086332,
+    "MeanRecall": 0.5771150937703107,
+    "MeanF1": 0.5336299872162203,
+    "LatestProbability": 0.9632641673088074,
+    "FinalScore": 0.6933026321396701,
+    "TradeCount": 674,
+    "WinRate": 0.3694362017804154,
+    "AvgTradeReturn": -0.050247018076922,
+    "CumulativeReturn": -0.4836709483064183,
+    "MaxDrawdown": -0.8811964868286855,
+    "Sharpe": -0.4198571213410726,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

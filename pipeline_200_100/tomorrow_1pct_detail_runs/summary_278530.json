@@ -1,0 +1,16 @@
+{
+  "Code": "278530",
+  "Name": "KODEX 200TR",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.37835497835497833,
+  "MeanRecall": 0.07053140096618357,
+  "MeanF1": 0.1029870593474583,
+  "LatestProbability": 0.5576785206794739,
+  "FinalScore": 0.21100044462071868,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

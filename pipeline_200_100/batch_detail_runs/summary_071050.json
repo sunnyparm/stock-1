@@ -1,0 +1,16 @@
+{
+  "Code": "071050",
+  "Name": "한국금융지주",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6743676615849857,
+  "MeanRecall": 0.6445498456579746,
+  "MeanF1": 0.6357937417914219,
+  "LatestProbability": 0.9598437547683716,
+  "FinalScore": 0.6472875883900993,
+  "SampleCount": 1497,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

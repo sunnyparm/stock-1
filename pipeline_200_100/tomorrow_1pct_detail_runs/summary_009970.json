@@ -1,0 +1,16 @@
+{
+  "Code": "009970",
+  "Name": "영원무역홀딩스",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2863636363636364,
+  "MeanRecall": 0.03159811827956989,
+  "MeanF1": 0.041334190081196334,
+  "LatestProbability": 0.3791704475879669,
+  "FinalScore": 0.1085806281729178,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

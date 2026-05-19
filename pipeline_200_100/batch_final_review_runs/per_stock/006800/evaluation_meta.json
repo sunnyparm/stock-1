@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T12:49:08.045055+00:00",
+  "status": "ok",
+  "ticker": "006800",
+  "feature_group": "momentum",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\006800\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\006800\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\006800\\evaluation_report.csv",
+  "report": {
+    "Code": "006800",
+    "FeatureGroup": "momentum",
+    "MeanPrecision": 0.7161712330518057,
+    "MeanRecall": 0.5851929941990184,
+    "MeanF1": 0.5273659190462551,
+    "LatestProbability": 0.9600526690483092,
+    "FinalScore": 0.6875621037870049,
+    "TradeCount": 622,
+    "WinRate": 0.3778135048231511,
+    "AvgTradeReturn": 0.0169316057759124,
+    "CumulativeReturn": -0.1597310345756809,
+    "MaxDrawdown": -0.8564063513370701,
+    "Sharpe": 0.1384164852267252,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T12:55:37.809838+00:00",
+  "status": "ok",
+  "ticker": "069500",
+  "feature_group": "stochastic",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\069500\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\069500\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\069500\\evaluation_report.csv",
+  "report": {
+    "Code": "069500",
+    "FeatureGroup": "stochastic",
+    "MeanPrecision": 0.6651068981705451,
+    "MeanRecall": 0.5432397236634117,
+    "MeanF1": 0.4433888768347436,
+    "LatestProbability": 0.9801207184791564,
+    "FinalScore": 0.6518850509003579,
+    "TradeCount": 542,
+    "WinRate": 0.4243542435424354,
+    "AvgTradeReturn": 0.1173351083957091,
+    "CumulativeReturn": 0.6457002105305996,
+    "MaxDrawdown": -0.7826668859790264,
+    "Sharpe": 1.2106657338408602,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

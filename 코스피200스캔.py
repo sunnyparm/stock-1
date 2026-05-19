@@ -202,9 +202,34 @@ def evaluate_single_stock(code, name, start_date):
     }
 
 
-def run_scan(start_date, limit, top_n, output_path, meta_output=None):
+def run_scan(start_date, limit, top_n, output_path, meta_output=None, collect_only=False):
     universe = get_kospi_top200_proxy(limit)
     print(f"scan universe count: {len(universe)}")
+
+    if collect_only:
+        universe.to_csv(output_path, index=False, encoding="utf-8-sig")
+        print("\n===== collected universe =====")
+        print(universe.head(top_n).to_string(index=False))
+        print(f"\noutput file: {output_path.resolve()}")
+
+        write_json(
+            meta_output,
+            {
+                "stage": "scan",
+                "created_at": utc_now_iso(),
+                "status": "ok",
+                "mode": "collect_only",
+                "start_date": start_date,
+                "limit": limit,
+                "top_n": top_n,
+                "success_count": len(universe),
+                "failure_count": 0,
+                "output_path": str(output_path.resolve()),
+                "top_code": None if universe.empty else str(universe.iloc[0]["Code"]).zfill(6),
+                "top_name": None if universe.empty else universe.iloc[0]["Name"],
+            },
+        )
+        return universe
 
     results = []
     failures = 0
@@ -266,6 +291,7 @@ def parse_args():
     parser.add_argument("--top-n", type=int, default=TOP_N, help="output top candidate count")
     parser.add_argument("--output", default=str(OUTPUT_PATH), help="result CSV path")
     parser.add_argument("--meta-output", default=None, help="result JSON path")
+    parser.add_argument("--collect-only", action="store_true", help="only collect universe list without scan scoring")
     return parser.parse_args()
 
 
@@ -277,4 +303,5 @@ if __name__ == "__main__":
         top_n=args.top_n,
         output_path=Path(args.output),
         meta_output=args.meta_output,
+        collect_only=args.collect_only,
     )

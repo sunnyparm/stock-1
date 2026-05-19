@@ -1,0 +1,16 @@
+{
+  "Code": "017670",
+  "Name": "SK텔레콤",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.5357142857142857,
+  "MeanRecall": 0.026464840416453316,
+  "MeanF1": 0.04883477633477633,
+  "LatestProbability": 0.3352542221546173,
+  "FinalScore": 0.17960047615425928,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "005850",
+  "Name": "에스엘",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.40460441843420564,
+  "MeanRecall": 0.09317280975026997,
+  "MeanF1": 0.14071405430647846,
+  "LatestProbability": 0.7672370076179504,
+  "FinalScore": 0.31042748326846104,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

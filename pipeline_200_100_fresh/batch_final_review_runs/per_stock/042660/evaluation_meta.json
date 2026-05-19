@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T21:51:33.894083+00:00",
+  "status": "ok",
+  "ticker": "042660",
+  "feature_group": "ema",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\042660\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\042660\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\042660\\evaluation_report.csv",
+  "report": {
+    "Code": "042660",
+    "FeatureGroup": "ema",
+    "MeanPrecision": 0.6667315109167058,
+    "MeanRecall": 0.426096345134855,
+    "MeanF1": 0.4507152546799967,
+    "LatestProbability": 0.8141291737556458,
+    "FinalScore": 0.5428055740994709,
+    "TradeCount": 462,
+    "WinRate": 0.4155844155844156,
+    "AvgTradeReturn": 0.1896700157257166,
+    "CumulativeReturn": 0.5710357545736817,
+    "MaxDrawdown": -0.6144894084191982,
+    "Sharpe": 0.94614104460728,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "003490",
+  "Name": "대한항공",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6393850241441734,
+  "MeanRecall": 0.8160235518536382,
+  "MeanF1": 0.7057452357122049,
+  "LatestProbability": 0.7860625386238098,
+  "FinalScore": 0.5025966152368149,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

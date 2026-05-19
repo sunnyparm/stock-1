@@ -1,0 +1,32 @@
+{
+  "stage": "feature_group_benchmark",
+  "created_at": "2026-04-28T12:02:58.043608+00:00",
+  "status": "ok",
+  "ticker": "006260",
+  "start_date": "2020-01-01",
+  "windows": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "period": 10,
+  "target": 2.0,
+  "n_splits": 5,
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\006260\\feature_benchmark.csv",
+  "best_row": {
+    "Ticker": "006260",
+    "FeatureGroup": "adx",
+    "AddedColumns": "PlusDI14, MinusDI14, ADX14",
+    "FeatureCount": 8,
+    "BestWindow": 30,
+    "MeanAccuracy": 0.5822429906542055,
+    "MeanPrecision": 0.7276907488851462,
+    "MeanRecall": 0.6981620718462824,
+    "MeanF1": 0.6726745360560498,
+    "LatestProbability": 0.9306851029396057,
+    "FinalScore": 0.677250939534371,
+    "Rows": 1526,
+    "Status": "ok"
+  }
+}

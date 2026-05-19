@@ -1,0 +1,16 @@
+{
+  "Code": "012750",
+  "Name": "에스원",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.22921568627450978,
+  "MeanRecall": 0.09478221415607986,
+  "MeanF1": 0.11035967816153573,
+  "LatestProbability": 0.3415093421936035,
+  "FinalScore": 0.07827929824006323,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

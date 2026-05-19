@@ -1,0 +1,16 @@
+{
+  "Code": "323410",
+  "Name": "카카오뱅크",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6823642687780245,
+  "MeanRecall": 0.7224188173267562,
+  "MeanF1": 0.6937810829421077,
+  "LatestProbability": 0.34168902039527893,
+  "FinalScore": 0.233156378551504,
+  "SampleCount": 1090,
+  "Rows": 1154,
+  "Status": "ok",
+  "Error": null
+}

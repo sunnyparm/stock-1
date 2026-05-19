@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T17:40:39.755839+00:00",
+  "status": "ok",
+  "ticker": "086790",
+  "feature_group": "stochastic",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\086790\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\086790\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\086790\\evaluation_report.csv",
+  "report": {
+    "Code": "086790",
+    "FeatureGroup": "stochastic",
+    "MeanPrecision": 0.6864586637958185,
+    "MeanRecall": 0.7881084983437747,
+    "MeanF1": 0.724187183025844,
+    "LatestProbability": 0.9648834466934204,
+    "FinalScore": 0.6623526015358693,
+    "TradeCount": 926,
+    "WinRate": 0.4265658747300216,
+    "AvgTradeReturn": 0.1015226525225323,
+    "CumulativeReturn": 0.7549121049939806,
+    "MaxDrawdown": -0.763540694631456,
+    "Sharpe": 1.0798202079904644,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

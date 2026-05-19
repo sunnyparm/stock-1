@@ -1,0 +1,16 @@
+{
+  "Code": "010060",
+  "Name": "OCI홀딩스",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4139578163771712,
+  "MeanRecall": 0.12263268999438066,
+  "MeanF1": 0.1546063309202369,
+  "LatestProbability": 0.5074436068534851,
+  "FinalScore": 0.21006024742762444,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

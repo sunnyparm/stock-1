@@ -1,0 +1,16 @@
+{
+  "Code": "015760",
+  "Name": "한국전력",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2907268170426065,
+  "MeanRecall": 0.06627998531528659,
+  "MeanF1": 0.09860791651454302,
+  "LatestProbability": 0.3070804476737976,
+  "FinalScore": 0.08927652112822186,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

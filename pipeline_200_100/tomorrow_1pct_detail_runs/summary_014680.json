@@ -1,0 +1,16 @@
+{
+  "Code": "014680",
+  "Name": "한솔케미칼",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2856558306206561,
+  "MeanRecall": 0.28336995945691595,
+  "MeanF1": 0.23585060597318003,
+  "LatestProbability": 0.38144052028656006,
+  "FinalScore": 0.10896070865483252,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

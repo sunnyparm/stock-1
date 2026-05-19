@@ -1,0 +1,16 @@
+{
+  "Code": "035250",
+  "Name": "강원랜드",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.23386363636363638,
+  "MeanRecall": 0.11730769230769231,
+  "MeanF1": 0.11014329892499679,
+  "LatestProbability": 0.23524703085422516,
+  "FinalScore": 0.055015726079317664,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

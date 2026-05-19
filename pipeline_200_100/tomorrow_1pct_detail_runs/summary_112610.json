@@ -1,0 +1,16 @@
+{
+  "Code": "112610",
+  "Name": "씨에스윈드",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3326621201520464,
+  "MeanRecall": 0.29395023939602255,
+  "MeanF1": 0.28216697459734563,
+  "LatestProbability": 0.44395923614501953,
+  "FinalScore": 0.14768842075708521,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

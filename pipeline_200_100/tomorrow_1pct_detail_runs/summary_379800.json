@@ -1,0 +1,16 @@
+{
+  "Code": "379800",
+  "Name": "KODEX 미국S&P500",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2,
+  "MeanRecall": 0.034524847428073234,
+  "MeanF1": 0.05883092394720302,
+  "LatestProbability": 0.03172468766570091,
+  "FinalScore": 0.006344937533140183,
+  "SampleCount": 1215,
+  "Rows": 1240,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+071050,macd,0.7084140450217811,0.6516662724692527,0.6629565548198818,0.97694331407547,0.692080364881188,734,0.4237057220708446,0.2225754227737668,2.3690220025120605,-0.8530074502618575,1.7755391445107829,보류,both model and trading metrics need improvement

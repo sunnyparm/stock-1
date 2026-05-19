@@ -1,0 +1,16 @@
+{
+  "Code": "000810",
+  "Name": "삼성화재",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7447623780575726,
+  "MeanRecall": 0.5868349394548587,
+  "MeanF1": 0.6178524283903359,
+  "LatestProbability": 0.9524902105331421,
+  "FinalScore": 0.7093788742732209,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

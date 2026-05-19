@@ -1,0 +1,16 @@
+{
+  "Code": "018670",
+  "Name": "SK가스",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.22775120376319777,
+  "MeanRecall": 0.08760204197538077,
+  "MeanF1": 0.12593814286053637,
+  "LatestProbability": 0.36943063139915466,
+  "FinalScore": 0.08413827100815569,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

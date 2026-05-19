@@ -1,0 +1,16 @@
+{
+  "Code": "360200",
+  "Name": "ACE 미국S&P500",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.05,
+  "MeanRecall": 0.0058823529411764705,
+  "MeanF1": 0.010526315789473684,
+  "LatestProbability": 0.03482756018638611,
+  "FinalScore": 0.0017413780093193056,
+  "SampleCount": 1354,
+  "Rows": 1404,
+  "Status": "ok",
+  "Error": null
+}

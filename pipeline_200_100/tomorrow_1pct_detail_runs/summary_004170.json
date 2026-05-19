@@ -1,0 +1,16 @@
+{
+  "Code": "004170",
+  "Name": "신세계",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.32087606837606836,
+  "MeanRecall": 0.08291130197427508,
+  "MeanF1": 0.10060775919762792,
+  "LatestProbability": 0.30340081453323364,
+  "FinalScore": 0.09735406050952071,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

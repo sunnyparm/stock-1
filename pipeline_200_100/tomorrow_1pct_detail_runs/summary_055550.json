@@ -1,0 +1,16 @@
+{
+  "Code": "055550",
+  "Name": "신한지주",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.19333333333333333,
+  "MeanRecall": 0.05670498084291188,
+  "MeanF1": 0.08607911457265834,
+  "LatestProbability": 0.5399066805839539,
+  "FinalScore": 0.10438195824623107,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

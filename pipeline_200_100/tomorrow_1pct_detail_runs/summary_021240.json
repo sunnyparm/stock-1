@@ -1,0 +1,16 @@
+{
+  "Code": "021240",
+  "Name": "코웨이",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3353389154704944,
+  "MeanRecall": 0.11321961620469083,
+  "MeanF1": 0.154958291662593,
+  "LatestProbability": 0.18373294174671173,
+  "FinalScore": 0.06161280542154583,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

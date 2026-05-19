@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-05-03T11:35:49.894005+00:00",
+  "status": "ok",
+  "ticker": "298040",
+  "feature_group": "adx",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\298040\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\298040\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\298040\\evaluation_report.csv",
+  "report": {
+    "Code": "298040",
+    "FeatureGroup": "adx",
+    "MeanPrecision": 0.7955898758689621,
+    "MeanRecall": 0.7467464741608587,
+    "MeanF1": 0.7255687852349256,
+    "LatestProbability": 0.9882670044898988,
+    "FinalScore": 0.7862552234275095,
+    "TradeCount": 772,
+    "WinRate": 0.4792746113989637,
+    "AvgTradeReturn": 0.9136775680347484,
+    "CumulativeReturn": 482.1531963642378,
+    "MaxDrawdown": -0.8192235085883255,
+    "Sharpe": 5.3394039805246045,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

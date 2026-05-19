@@ -1,0 +1,16 @@
+{
+  "Code": "035420",
+  "Name": "NAVER",
+  "BestWindow": 30,
+  "BestPeriod": 10,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.5717918046569597,
+  "MeanRecall": 0.8036407892097943,
+  "MeanF1": 0.6623768603700407,
+  "LatestProbability": 0.7139155268669128,
+  "FinalScore": 0.40821104747985626,
+  "SampleCount": 1492,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

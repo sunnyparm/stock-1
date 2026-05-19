@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T12:22:27.220354+00:00",
+  "status": "ok",
+  "ticker": "039490",
+  "feature_group": "macd",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\039490\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\039490\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\039490\\evaluation_report.csv",
+  "report": {
+    "Code": "039490",
+    "FeatureGroup": "macd",
+    "MeanPrecision": 0.7200146394308071,
+    "MeanRecall": 0.8089403387764941,
+    "MeanF1": 0.7514220373919639,
+    "LatestProbability": 0.9888057708740234,
+    "FinalScore": 0.7119546305829613,
+    "TradeCount": 879,
+    "WinRate": 0.4391353811149033,
+    "AvgTradeReturn": 0.2812593802825029,
+    "CumulativeReturn": 5.199507246670272,
+    "MaxDrawdown": -0.6911985117179142,
+    "Sharpe": 2.169591866044286,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

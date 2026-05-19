@@ -1,0 +1,37 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-29T18:30:48.236976+00:00",
+  "status": "ok",
+  "ticker": "005830",
+  "start_date": "2020-01-01",
+  "feature_group": "rsi",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "RSI14"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\005830\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\005830\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\005830\\backtest_summary.csv",
+  "config": {
+    "window": 5,
+    "period": 15,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 15,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "005830",
+    "TradeCount": 580,
+    "WinRate": 0.45689655172413796,
+    "AvgTradeReturn": 0.16214805960993625,
+    "CumulativeReturn": 0.8426565688077003,
+    "MaxDrawdown": -0.7411943360751971,
+    "Sharpe": 1.1593140406420643,
+    "Status": "ok"
+  }
+}

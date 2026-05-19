@@ -1,0 +1,16 @@
+{
+  "Code": "005935",
+  "Name": "삼성전자우",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.612967351697411,
+  "MeanRecall": 0.7326252041802055,
+  "MeanF1": 0.6001016625472542,
+  "LatestProbability": 0.8676676154136658,
+  "FinalScore": 0.5318519203737224,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "068270",
+  "Name": "셀트리온",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6921855848195134,
+  "MeanRecall": 0.806677749495087,
+  "MeanF1": 0.7384769284744146,
+  "LatestProbability": 0.905389666557312,
+  "FinalScore": 0.6266976758355173,
+  "SampleCount": 1514,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

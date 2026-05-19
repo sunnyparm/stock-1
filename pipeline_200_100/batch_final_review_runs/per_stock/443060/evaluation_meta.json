@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T15:57:00.043683+00:00",
+  "status": "ok",
+  "ticker": "443060",
+  "feature_group": "sma",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\443060\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\443060\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\443060\\evaluation_report.csv",
+  "report": {
+    "Code": "443060",
+    "FeatureGroup": "sma",
+    "MeanPrecision": 0.8204773242630387,
+    "MeanRecall": 0.7585353785254825,
+    "MeanF1": 0.6967861877033473,
+    "LatestProbability": 0.951231062412262,
+    "FinalScore": 0.7804635168439003,
+    "TradeCount": 187,
+    "WinRate": 0.4171122994652406,
+    "AvgTradeReturn": 0.0057418967788418,
+    "CumulativeReturn": -0.1373736090586491,
+    "MaxDrawdown": -0.4501745805276281,
+    "Sharpe": 0.0191066078974,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

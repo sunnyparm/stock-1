@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T18:12:22.540960+00:00",
+  "status": "ok",
+  "ticker": "161390",
+  "feature_group": "rsi",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\161390\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\161390\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\161390\\evaluation_report.csv",
+  "report": {
+    "Code": "161390",
+    "FeatureGroup": "rsi",
+    "MeanPrecision": 0.7042019760732366,
+    "MeanRecall": 0.7801532056099657,
+    "MeanF1": 0.7295373044201746,
+    "LatestProbability": 0.953487753868103,
+    "FinalScore": 0.67144796043555,
+    "TradeCount": 886,
+    "WinRate": 0.4334085778781038,
+    "AvgTradeReturn": 0.1861310914801144,
+    "CumulativeReturn": 2.222857273233969,
+    "MaxDrawdown": -0.8517374970043154,
+    "Sharpe": 1.680871011031122,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "stage": "codex_agent_runtime",
+  "created_at": "2026-04-28T10:27:49.013119+00:00",
+  "status": "ready",
+  "mode": "pending_codex_spawn",
+  "selected_ticker": "402340",
+  "selected_feature_group": "cci",
+  "intermediate_decision": {
+    "stage": "intermediate_orchestrator",
+    "created_at": "2026-04-28T10:27:39.648798+00:00",
+    "status": "ok",
+    "selected_ticker": "402340",
+    "selected_feature_group": "cci",
+    "selected_added_columns": "CCI20",
+    "selected_window": 30,
+    "selected_period": 15,
+    "selected_target": 2.0
+  },
+  "paths": {
+    "scan_results_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\scan_results.csv",
+    "scan_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\scan_meta.json",
+    "batch_detail_validation_summary_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_detail_validation_summary.csv",
+    "batch_detail_validation_detail_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_detail_validation_detail.csv",
+    "batch_detail_validation_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_detail_validation_meta.json",
+    "candidate_selection_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\candidate_selection.json",
+    "feature_candidates_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\feature_candidates.csv",
+    "feature_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\feature_meta.json",
+    "feature_benchmark_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\feature_benchmark.csv",
+    "feature_benchmark_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\feature_benchmark_meta.json",
+    "tuning_results_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\tuning_results.csv",
+    "tuning_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\tuning_meta.json",
+    "backtest_summary_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\backtest_summary.csv",
+    "backtest_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\backtest_meta.json",
+    "trade_log_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\trade_log.csv",
+    "evaluation_report_csv": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\evaluation_report.csv",
+    "evaluation_meta_json": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\evaluation_meta.json"
+  },
+  "spawn_order": [
+    "feature-group-benchmark-agent",
+    "hyperparameter-tuning-agent",
+    "performance-evaluation-agent",
+    "stock-ml-orchestrator"
+  ],
+  "primary_metric": "MeanPrecision"
+}

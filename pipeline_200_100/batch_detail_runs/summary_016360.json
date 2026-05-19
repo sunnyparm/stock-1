@@ -1,0 +1,16 @@
+{
+  "Code": "016360",
+  "Name": "삼성증권",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6531538598328426,
+  "MeanRecall": 0.5236693277153107,
+  "MeanF1": 0.4846400471521831,
+  "LatestProbability": 0.8954373002052307,
+  "FinalScore": 0.5848583288673462,
+  "SampleCount": 1497,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

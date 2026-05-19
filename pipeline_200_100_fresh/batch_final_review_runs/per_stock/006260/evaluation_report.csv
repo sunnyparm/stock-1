@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+006260,cci,0.7882855555598389,0.5999730810644517,0.6266230870578696,0.9852882027626038,0.7766884583012743,669,0.4573991031390134,0.4808935520062506,13.11119775350779,-0.5601052808901661,2.985977059386509,보류,both model and trading metrics need improvement

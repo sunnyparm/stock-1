@@ -1,0 +1,40 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-29T17:24:31.798888+00:00",
+  "status": "ok",
+  "ticker": "016360",
+  "start_date": "2020-01-01",
+  "feature_group": "bollinger",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "BBMid",
+    "BBUpper",
+    "BBLower",
+    "BBWidth"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\016360\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\016360\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\016360\\backtest_summary.csv",
+  "config": {
+    "window": 20,
+    "period": 15,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 15,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "016360",
+    "TradeCount": 545,
+    "WinRate": 0.3944954128440367,
+    "AvgTradeReturn": -0.1439179471232719,
+    "CumulativeReturn": -0.6389127072632045,
+    "MaxDrawdown": -0.9491558920498342,
+    "Sharpe": -1.1503681988916563,
+    "Status": "ok"
+  }
+}

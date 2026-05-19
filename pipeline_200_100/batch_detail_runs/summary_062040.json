@@ -1,0 +1,16 @@
+{
+  "Code": "062040",
+  "Name": "산일전기",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7996632996632996,
+  "MeanRecall": 0.9814814814814815,
+  "MeanF1": 0.8713769518647568,
+  "LatestProbability": 0.8762820959091187,
+  "FinalScore": 0.7007306322505579,
+  "SampleCount": 362,
+  "Rows": 426,
+  "Status": "ok",
+  "Error": null
+}

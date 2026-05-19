@@ -1,0 +1,16 @@
+{
+  "Code": "278470",
+  "Name": "에이피알",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4253445305770887,
+  "MeanRecall": 0.3311375661375661,
+  "MeanF1": 0.2950791166753608,
+  "LatestProbability": 0.6338046193122864,
+  "FinalScore": 0.26958532827897486,
+  "SampleCount": 499,
+  "Rows": 529,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "001440",
+  "Name": "대한전선",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3260099375457019,
+  "MeanRecall": 0.10560375613007192,
+  "MeanF1": 0.14762414846135777,
+  "LatestProbability": 0.7135618925094604,
+  "FinalScore": 0.23262826801200207,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

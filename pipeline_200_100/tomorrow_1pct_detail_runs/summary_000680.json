@@ -1,0 +1,16 @@
+{
+  "Code": "000680",
+  "Name": "미래에셋증권2우B",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.527440794499618,
+  "MeanRecall": 0.08013667053262546,
+  "MeanF1": 0.12930748572801137,
+  "LatestProbability": 0.11266303062438965,
+  "FinalScore": 0.05942307838326287,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "204320",
+  "Name": "HL만도",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.33586778190456057,
+  "MeanRecall": 0.11812731873707483,
+  "MeanF1": 0.14157976003487732,
+  "LatestProbability": 0.47396495938301086,
+  "FinalScore": 0.15918955960845702,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

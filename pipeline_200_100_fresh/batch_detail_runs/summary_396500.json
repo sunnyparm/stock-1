@@ -1,0 +1,16 @@
+{
+  "Code": "396500",
+  "Name": "TIGER 반도체TOP10",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.8091743134821325,
+  "MeanRecall": 0.6592157495621668,
+  "MeanF1": 0.6350857241400241,
+  "LatestProbability": 0.962115466594696,
+  "FinalScore": 0.7785191221723048,
+  "SampleCount": 1090,
+  "Rows": 1154,
+  "Status": "ok",
+  "Error": null
+}

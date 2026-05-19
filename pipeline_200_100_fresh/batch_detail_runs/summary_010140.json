@@ -1,0 +1,16 @@
+{
+  "Code": "010140",
+  "Name": "삼성중공업",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 3.0,
+  "MeanPrecision": 0.7451996266449314,
+  "MeanRecall": 0.4918941353395506,
+  "MeanF1": 0.5188129179025588,
+  "LatestProbability": 0.3635193705558777,
+  "FinalScore": 0.27089449921644054,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

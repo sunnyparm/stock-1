@@ -1,0 +1,16 @@
+{
+  "Code": "005380",
+  "Name": "현대차",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.44858143746707935,
+  "MeanRecall": 0.39568475857386687,
+  "MeanF1": 0.39647132169070165,
+  "LatestProbability": 0.5835872292518616,
+  "FinalScore": 0.26178639818523003,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

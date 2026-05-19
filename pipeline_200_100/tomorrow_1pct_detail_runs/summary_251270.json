@@ -1,0 +1,16 @@
+{
+  "Code": "251270",
+  "Name": "넷마블",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.403968253968254,
+  "MeanRecall": 0.13178358623718214,
+  "MeanF1": 0.16173150233885464,
+  "LatestProbability": 0.45160919427871704,
+  "FinalScore": 0.18243577768878333,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

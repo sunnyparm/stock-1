@@ -1,0 +1,16 @@
+{
+  "Code": "003550",
+  "Name": "LG",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.628424476044683,
+  "MeanRecall": 0.6065976729090661,
+  "MeanF1": 0.5507040795953885,
+  "LatestProbability": 0.6919153928756714,
+  "FinalScore": 0.43481656823514475,
+  "SampleCount": 1497,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

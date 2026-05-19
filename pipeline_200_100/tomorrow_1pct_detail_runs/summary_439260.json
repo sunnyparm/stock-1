@@ -1,0 +1,16 @@
+{
+  "Code": "439260",
+  "Name": "대한조선",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.1,
+  "MeanRecall": 0.04444444444444444,
+  "MeanF1": 0.06153846153846154,
+  "LatestProbability": 0.0719079077243805,
+  "FinalScore": 0.00719079077243805,
+  "SampleCount": 157,
+  "Rows": 182,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T16:01:15.020939+00:00",
+  "status": "ok",
+  "ticker": "032830",
+  "feature_group": "cci",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\032830\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\032830\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\032830\\evaluation_report.csv",
+  "report": {
+    "Code": "032830",
+    "FeatureGroup": "cci",
+    "MeanPrecision": 0.7265880616030541,
+    "MeanRecall": 0.5703883411079447,
+    "MeanF1": 0.5389126006144205,
+    "LatestProbability": 0.97949481010437,
+    "FinalScore": 0.7116892354239859,
+    "TradeCount": 612,
+    "WinRate": 0.3856209150326797,
+    "AvgTradeReturn": 0.1797884694607913,
+    "CumulativeReturn": 1.217356396180214,
+    "MaxDrawdown": -0.855218192680783,
+    "Sharpe": 1.4004679077447395,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

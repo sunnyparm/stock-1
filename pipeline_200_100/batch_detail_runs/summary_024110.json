@@ -1,0 +1,16 @@
+{
+  "Code": "024110",
+  "Name": "기업은행",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7196289218028349,
+  "MeanRecall": 0.4992198520914787,
+  "MeanF1": 0.45067673075693515,
+  "LatestProbability": 0.9186605215072632,
+  "FinalScore": 0.6610946805951018,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

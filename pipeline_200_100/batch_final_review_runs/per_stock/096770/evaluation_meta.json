@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T18:43:35.209286+00:00",
+  "status": "ok",
+  "ticker": "096770",
+  "feature_group": "adx",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\096770\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\096770\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\096770\\evaluation_report.csv",
+  "report": {
+    "Code": "096770",
+    "FeatureGroup": "adx",
+    "MeanPrecision": 0.6810903698575703,
+    "MeanRecall": 0.8693166816829654,
+    "MeanF1": 0.7610158712236228,
+    "LatestProbability": 0.8603228330612183,
+    "FinalScore": 0.5859575965665779,
+    "TradeCount": 1004,
+    "WinRate": 0.3705179282868526,
+    "AvgTradeReturn": -0.1664005086311962,
+    "CumulativeReturn": -0.9138747177677154,
+    "MaxDrawdown": -0.9570669703079928,
+    "Sharpe": -1.3257244046464818,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

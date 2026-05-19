@@ -1,0 +1,16 @@
+{
+  "Code": "138040",
+  "Name": "메리츠금융지주",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4504761068294433,
+  "MeanRecall": 0.3125265113546108,
+  "MeanF1": 0.3061946039035591,
+  "LatestProbability": 0.4828563928604126,
+  "FinalScore": 0.21751526801346685,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

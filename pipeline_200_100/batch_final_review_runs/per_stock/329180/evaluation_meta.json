@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T15:27:30.187508+00:00",
+  "status": "ok",
+  "ticker": "329180",
+  "feature_group": "bollinger",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\329180\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\329180\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\329180\\evaluation_report.csv",
+  "report": {
+    "Code": "329180",
+    "FeatureGroup": "bollinger",
+    "MeanPrecision": 0.8000917352393205,
+    "MeanRecall": 0.7684721272879168,
+    "MeanF1": 0.7797684101613654,
+    "LatestProbability": 0.8053998947143555,
+    "FinalScore": 0.6443937993235748,
+    "TradeCount": 505,
+    "WinRate": 0.4633663366336634,
+    "AvgTradeReturn": 0.6155793810988004,
+    "CumulativeReturn": 12.676073704313554,
+    "MaxDrawdown": -0.5058546508386905,
+    "Sharpe": 3.1327441764224813,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

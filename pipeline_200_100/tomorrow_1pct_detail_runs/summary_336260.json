@@ -1,0 +1,16 @@
+{
+  "Code": "336260",
+  "Name": "두산퓨얼셀",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3141807943226277,
+  "MeanRecall": 0.4870041882895751,
+  "MeanF1": 0.3237271784218071,
+  "LatestProbability": 0.5052495002746582,
+  "FinalScore": 0.15873968932740282,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

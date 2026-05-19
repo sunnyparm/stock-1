@@ -1,0 +1,16 @@
+{
+  "Code": "012330",
+  "Name": "현대모비스",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.44781754492841913,
+  "MeanRecall": 0.3077230248681862,
+  "MeanF1": 0.3354556795976641,
+  "LatestProbability": 0.6031846404075623,
+  "FinalScore": 0.27011666480584584,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

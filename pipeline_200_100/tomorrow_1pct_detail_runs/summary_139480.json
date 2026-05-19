@@ -1,0 +1,16 @@
+{
+  "Code": "139480",
+  "Name": "이마트",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.29804685510567863,
+  "MeanRecall": 0.13508139292647733,
+  "MeanF1": 0.17380715825177542,
+  "LatestProbability": 0.23128651082515717,
+  "FinalScore": 0.0689342171798036,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

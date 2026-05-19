@@ -1,0 +1,16 @@
+{
+  "Code": "353200",
+  "Name": "대덕전자",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.42274926686217007,
+  "MeanRecall": 0.11483590793979799,
+  "MeanF1": 0.15551888303084477,
+  "LatestProbability": 0.635794997215271,
+  "FinalScore": 0.26878186894739126,
+  "SampleCount": 1410,
+  "Rows": 1460,
+  "Status": "ok",
+  "Error": null
+}

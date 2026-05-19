@@ -1,0 +1,16 @@
+{
+  "Code": "267250",
+  "Name": "HD현대",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.59375,
+  "MeanRecall": 0.07161621656258274,
+  "MeanF1": 0.08789364287963329,
+  "LatestProbability": 0.36498716473579407,
+  "FinalScore": 0.21671112906187773,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

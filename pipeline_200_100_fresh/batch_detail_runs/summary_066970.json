@@ -1,0 +1,16 @@
+{
+  "Code": "066970",
+  "Name": "엘앤에프",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7779437493983241,
+  "MeanRecall": 0.9583576085448744,
+  "MeanF1": 0.8556178790402189,
+  "LatestProbability": 0.955352783203125,
+  "FinalScore": 0.7432107261631633,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

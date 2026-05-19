@@ -1,0 +1,16 @@
+{
+  "Code": "018880",
+  "Name": "한온시스템",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.300044300604211,
+  "MeanRecall": 0.12982474933004357,
+  "MeanF1": 0.17388032902751074,
+  "LatestProbability": 0.5217634439468384,
+  "FinalScore": 0.15655214761987357,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

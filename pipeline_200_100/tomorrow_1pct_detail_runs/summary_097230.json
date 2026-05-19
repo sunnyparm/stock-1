@@ -1,0 +1,16 @@
+{
+  "Code": "097230",
+  "Name": "HJ중공업",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3791390160183067,
+  "MeanRecall": 0.24089091111888364,
+  "MeanF1": 0.24750634403399516,
+  "LatestProbability": 0.11502639204263687,
+  "FinalScore": 0.04361099309518133,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

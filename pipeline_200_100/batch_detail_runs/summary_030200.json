@@ -1,0 +1,16 @@
+{
+  "Code": "030200",
+  "Name": "KT",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7458909133274905,
+  "MeanRecall": 0.551119613342681,
+  "MeanF1": 0.53967017242355,
+  "LatestProbability": 0.7414385676383972,
+  "FinalScore": 0.5530322903920304,
+  "SampleCount": 1512,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

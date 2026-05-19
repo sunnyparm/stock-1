@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T20:47:20.285974+00:00",
+  "status": "ok",
+  "ticker": "326030",
+  "feature_group": "log_return",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\326030\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\326030\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\326030\\evaluation_report.csv",
+  "report": {
+    "Code": "326030",
+    "FeatureGroup": "log_return",
+    "MeanPrecision": 0.6761673757656339,
+    "MeanRecall": 0.794189663047568,
+    "MeanF1": 0.712227155464543,
+    "LatestProbability": 0.8045552372932434,
+    "FinalScore": 0.5440140034590693,
+    "TradeCount": 855,
+    "WinRate": 0.3602339181286549,
+    "AvgTradeReturn": -0.1375689700959058,
+    "CumulativeReturn": -0.821174756625325,
+    "MaxDrawdown": -0.8653239752764619,
+    "Sharpe": -1.1190414721883497,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

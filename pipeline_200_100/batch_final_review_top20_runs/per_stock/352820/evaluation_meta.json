@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-05-03T12:21:34.546417+00:00",
+  "status": "ok",
+  "ticker": "352820",
+  "feature_group": "rolling_correlation",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\352820\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\352820\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\352820\\evaluation_report.csv",
+  "report": {
+    "Code": "352820",
+    "FeatureGroup": "rolling_correlation",
+    "MeanPrecision": 0.7668034240090909,
+    "MeanRecall": 0.9047520690084828,
+    "MeanF1": 0.8223395466145427,
+    "LatestProbability": 0.9020118117332458,
+    "FinalScore": 0.6916657457336963,
+    "TradeCount": 791,
+    "WinRate": 0.4412136536030341,
+    "AvgTradeReturn": 0.2712960397571332,
+    "CumulativeReturn": 3.7648459233227287,
+    "MaxDrawdown": -0.6834280272502653,
+    "Sharpe": 1.9918777325616213,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

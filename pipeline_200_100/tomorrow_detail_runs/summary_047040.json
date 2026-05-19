@@ -1,0 +1,16 @@
+{
+  "Code": "047040",
+  "Name": "대우건설",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.5188551443280697,
+  "MeanRecall": 0.264988120508603,
+  "MeanF1": 0.3353984972802825,
+  "LatestProbability": 0.6185153126716614,
+  "FinalScore": 0.320919851825376,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

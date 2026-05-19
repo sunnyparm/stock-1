@@ -1,0 +1,16 @@
+{
+  "Code": "028670",
+  "Name": "팬오션",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.31750505050505046,
+  "MeanRecall": 0.13346583824078861,
+  "MeanF1": 0.1727384240247022,
+  "LatestProbability": 0.24136517941951752,
+  "FinalScore": 0.07663466348175448,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

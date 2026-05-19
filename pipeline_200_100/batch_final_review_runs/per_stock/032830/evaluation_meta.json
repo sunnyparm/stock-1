@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T12:44:11.235660+00:00",
+  "status": "ok",
+  "ticker": "032830",
+  "feature_group": "momentum",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\032830\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\032830\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\032830\\evaluation_report.csv",
+  "report": {
+    "Code": "032830",
+    "FeatureGroup": "momentum",
+    "MeanPrecision": 0.7568281235537508,
+    "MeanRecall": 0.5151780601535288,
+    "MeanF1": 0.5780844202952375,
+    "LatestProbability": 0.9493820667266846,
+    "FinalScore": 0.7185190480963386,
+    "TradeCount": 536,
+    "WinRate": 0.4757462686567164,
+    "AvgTradeReturn": 0.6394390016110242,
+    "CumulativeReturn": 23.24447967730696,
+    "MaxDrawdown": -0.4976470336097854,
+    "Sharpe": 5.01583192805263,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

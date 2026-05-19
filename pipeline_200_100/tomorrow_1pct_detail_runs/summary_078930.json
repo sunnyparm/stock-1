@@ -1,0 +1,16 @@
+{
+  "Code": "078930",
+  "Name": "GS",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.48571428571428577,
+  "MeanRecall": 0.06073684210526316,
+  "MeanF1": 0.10532041728763039,
+  "LatestProbability": 0.47641241550445557,
+  "FinalScore": 0.23140031610216416,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

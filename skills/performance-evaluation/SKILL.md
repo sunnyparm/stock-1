@@ -115,3 +115,14 @@ description: Use when interpreting model quality and trading quality together fo
 - 기준선 대비 개선 여부를 먼저 말한다.
 - 모델 지표와 거래 지표를 나눠 요약한다.
 - 최종 판단은 `반영`, `보류`, `추가 검증` 중 하나로 명확히 말한다.
+## Final Review Automation
+
+- When the user asks to run, evaluate, validate, or finish review, do not stop at `pending_agent_review`.
+- If pipeline outputs and `agent_runtime_manifest.json` already exist, continue through spawned-agent review in the same turn whenever possible.
+- Finish these steps without asking again unless execution is impossible:
+  - run specialist agent judgments
+  - run orchestrator consolidation
+  - update the final decision artifact such as `pipeline_decision.json`
+- Default behavior for this workflow is: do not ask again, complete final judgment.
+- When the user specifies a stock count such as 50, 100, or 200, use that same count for both detail validation and final review unless they explicitly separate the counts.
+- In that workflow, show final review outputs first and treat scan output and detail-only output as intermediate artifacts.

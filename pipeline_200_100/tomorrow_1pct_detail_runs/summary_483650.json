@@ -1,0 +1,16 @@
+{
+  "Code": "483650",
+  "Name": "달바글로벌",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3307142857142857,
+  "MeanRecall": 0.42478354978354976,
+  "MeanF1": 0.31968274576384037,
+  "LatestProbability": 0.37005311250686646,
+  "FinalScore": 0.12238185077905654,
+  "SampleCount": 201,
+  "Rows": 231,
+  "Status": "ok",
+  "Error": null
+}

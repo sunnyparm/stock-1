@@ -1,0 +1,16 @@
+{
+  "Code": "489790",
+  "Name": "한화비전",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.27487179487179486,
+  "MeanRecall": 0.125,
+  "MeanF1": 0.1424430641821946,
+  "LatestProbability": 0.320033460855484,
+  "FinalScore": 0.08796817180437919,
+  "SampleCount": 356,
+  "Rows": 386,
+  "Status": "ok",
+  "Error": null
+}

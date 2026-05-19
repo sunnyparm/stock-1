@@ -1,0 +1,16 @@
+{
+  "Code": "042660",
+  "Name": "한화오션",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7213226560111815,
+  "MeanRecall": 0.5822636298964653,
+  "MeanF1": 0.6049620692685763,
+  "LatestProbability": 0.7506405711174011,
+  "FinalScore": 0.541454050468154,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

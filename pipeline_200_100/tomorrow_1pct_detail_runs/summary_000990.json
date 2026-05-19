@@ -1,0 +1,16 @@
+{
+  "Code": "000990",
+  "Name": "DB하이텍",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.36929824561403507,
+  "MeanRecall": 0.08120643315280046,
+  "MeanF1": 0.10874541939780051,
+  "LatestProbability": 0.5535112619400024,
+  "FinalScore": 0.20441073796205353,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

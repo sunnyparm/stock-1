@@ -1,0 +1,16 @@
+{
+  "Code": "005490",
+  "Name": "POSCO홀딩스",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6984286987522281,
+  "MeanRecall": 0.5876266262234306,
+  "MeanF1": 0.606522185410135,
+  "LatestProbability": 0.4749739468097687,
+  "FinalScore": 0.3317354356115568,
+  "SampleCount": 1499,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "066570",
+  "Name": "LG전자",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.48959679442890297,
+  "MeanRecall": 0.48179250128402673,
+  "MeanF1": 0.46650841810136956,
+  "LatestProbability": 0.5335496664047241,
+  "FinalScore": 0.2612242063403635,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

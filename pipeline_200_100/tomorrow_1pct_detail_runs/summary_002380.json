@@ -1,0 +1,16 @@
+{
+  "Code": "002380",
+  "Name": "KCC",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.5108225108225108,
+  "MeanRecall": 0.07895511734192924,
+  "MeanF1": 0.12340832266544295,
+  "LatestProbability": 0.45465439558029175,
+  "FinalScore": 0.2322476999068157,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

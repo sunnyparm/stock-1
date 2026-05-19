@@ -1,0 +1,2 @@
+﻿Code,Name,window,period,target,mean_precision,mean_recall,mean_f1,mean_pred_positive_rate,mean_actual_positive_rate,latest_probability,final_score,sample_count,Status,Error
+000126,삼성에피스홀딩스,,,,,,,,,,,0,failed,stock data is empty

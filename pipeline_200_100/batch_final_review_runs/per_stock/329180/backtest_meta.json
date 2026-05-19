@@ -1,0 +1,40 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-28T15:27:30.165438+00:00",
+  "status": "ok",
+  "ticker": "329180",
+  "start_date": "2020-01-01",
+  "feature_group": "bollinger",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "BBMid",
+    "BBUpper",
+    "BBLower",
+    "BBWidth"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\329180\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\329180\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\329180\\backtest_summary.csv",
+  "config": {
+    "window": 30,
+    "period": 15,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 15,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "329180",
+    "TradeCount": 505,
+    "WinRate": 0.4633663366336634,
+    "AvgTradeReturn": 0.6155793810988004,
+    "CumulativeReturn": 12.676073704313554,
+    "MaxDrawdown": -0.5058546508386905,
+    "Sharpe": 3.1327441764224813,
+    "Status": "ok"
+  }
+}

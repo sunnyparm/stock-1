@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+042700,ema,0.7409103271928968,0.6556970971213731,0.5806472435945031,0.8573045134544373,0.6351857675674744,729,0.4238683127572016,0.3433892922284151,5.0101747921379225,-0.7969419610986588,2.0746668025920885,보류,both model and trading metrics need improvement

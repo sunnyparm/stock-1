@@ -1,0 +1,16 @@
+{
+  "Code": "010130",
+  "Name": "고려아연",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.5155419942376464,
+  "MeanRecall": 0.29648452375055173,
+  "MeanF1": 0.32892026379006045,
+  "LatestProbability": 0.49320656061172485,
+  "FinalScore": 0.25426869382885925,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

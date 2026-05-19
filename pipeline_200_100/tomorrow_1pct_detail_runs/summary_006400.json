@@ -1,0 +1,16 @@
+{
+  "Code": "006400",
+  "Name": "삼성SDI",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3205356339566866,
+  "MeanRecall": 0.2324288315227485,
+  "MeanF1": 0.23719212633250564,
+  "LatestProbability": 0.5533788800239563,
+  "FinalScore": 0.17737765012672005,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

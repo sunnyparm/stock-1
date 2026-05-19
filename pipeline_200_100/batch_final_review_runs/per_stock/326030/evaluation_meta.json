@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T16:25:50.548662+00:00",
+  "status": "ok",
+  "ticker": "326030",
+  "feature_group": "ema",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\326030\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\326030\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\326030\\evaluation_report.csv",
+  "report": {
+    "Code": "326030",
+    "FeatureGroup": "ema",
+    "MeanPrecision": 0.6752587130377606,
+    "MeanRecall": 0.7744801416883483,
+    "MeanF1": 0.6941050775019892,
+    "LatestProbability": 0.9037337899208068,
+    "FinalScore": 0.610254115910662,
+    "TradeCount": 816,
+    "WinRate": 0.3602941176470588,
+    "AvgTradeReturn": -0.1316921625820238,
+    "CumulativeReturn": -0.7938305911066335,
+    "MaxDrawdown": -0.9100193655033986,
+    "Sharpe": -1.063389607194796,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

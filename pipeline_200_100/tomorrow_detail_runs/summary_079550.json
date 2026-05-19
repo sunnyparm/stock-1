@@ -1,0 +1,16 @@
+{
+  "Code": "079550",
+  "Name": "LIG디펜스앤에어로스페이스",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4905668825536054,
+  "MeanRecall": 0.5175575375320078,
+  "MeanF1": 0.47253866012822937,
+  "LatestProbability": 0.5966928005218506,
+  "FinalScore": 0.2927177269941846,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

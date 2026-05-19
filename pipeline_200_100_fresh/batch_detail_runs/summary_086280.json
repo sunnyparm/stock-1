@@ -1,0 +1,16 @@
+{
+  "Code": "086280",
+  "Name": "현대글로비스",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7240653665769871,
+  "MeanRecall": 0.6767580206728558,
+  "MeanF1": 0.6453389682514106,
+  "LatestProbability": 0.8413404226303101,
+  "FinalScore": 0.6091854615278527,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

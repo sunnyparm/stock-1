@@ -1,0 +1,16 @@
+{
+  "Code": "088980",
+  "Name": "맥쿼리인프라",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.04,
+  "MeanRecall": 0.006896551724137931,
+  "MeanF1": 0.011764705882352941,
+  "LatestProbability": 0.07420070469379425,
+  "FinalScore": 0.00296802818775177,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "032640",
+  "Name": "LG유플러스",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.5,
+  "MeanRecall": 0.021929824561403508,
+  "MeanF1": 0.041974921630094045,
+  "LatestProbability": 0.14048045873641968,
+  "FinalScore": 0.07024022936820984,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

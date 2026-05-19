@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T17:24:31.828866+00:00",
+  "status": "ok",
+  "ticker": "016360",
+  "feature_group": "bollinger",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\016360\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\016360\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\016360\\evaluation_report.csv",
+  "report": {
+    "Code": "016360",
+    "FeatureGroup": "bollinger",
+    "MeanPrecision": 0.6551454158715488,
+    "MeanRecall": 0.4944868329690547,
+    "MeanF1": 0.4681176103260727,
+    "LatestProbability": 0.9737040996551514,
+    "FinalScore": 0.6379177773044061,
+    "TradeCount": 545,
+    "WinRate": 0.3944954128440367,
+    "AvgTradeReturn": -0.1439179471232719,
+    "CumulativeReturn": -0.6389127072632045,
+    "MaxDrawdown": -0.9491558920498342,
+    "Sharpe": -1.1503681988916563,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

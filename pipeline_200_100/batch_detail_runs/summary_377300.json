@@ -1,0 +1,16 @@
+{
+  "Code": "377300",
+  "Name": "카카오페이",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7067350287940923,
+  "MeanRecall": 0.9053280662876964,
+  "MeanF1": 0.7851979344499936,
+  "LatestProbability": 0.8525823354721069,
+  "FinalScore": 0.602549801409214,
+  "SampleCount": 1033,
+  "Rows": 1097,
+  "Status": "ok",
+  "Error": null
+}

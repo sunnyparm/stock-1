@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T16:12:42.995449+00:00",
+  "status": "ok",
+  "ticker": "272210",
+  "feature_group": "sma",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\272210\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\272210\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\272210\\evaluation_report.csv",
+  "report": {
+    "Code": "272210",
+    "FeatureGroup": "sma",
+    "MeanPrecision": 0.7146521182044111,
+    "MeanRecall": 0.9094364262109308,
+    "MeanF1": 0.7901861365496063,
+    "LatestProbability": 0.9143637418746948,
+    "FinalScore": 0.6534519849400621,
+    "TradeCount": 1042,
+    "WinRate": 0.4107485604606526,
+    "AvgTradeReturn": 0.2572313701454985,
+    "CumulativeReturn": 3.9538176437056727,
+    "MaxDrawdown": -0.7581116901278566,
+    "Sharpe": 1.784050073589864,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

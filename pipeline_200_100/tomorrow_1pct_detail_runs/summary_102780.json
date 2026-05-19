@@ -1,0 +1,16 @@
+{
+  "Code": "102780",
+  "Name": "KODEX 삼성그룹",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2732126696832579,
+  "MeanRecall": 0.05303811667202515,
+  "MeanF1": 0.08141264793626855,
+  "LatestProbability": 0.4309832453727722,
+  "FinalScore": 0.1177500830570497,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

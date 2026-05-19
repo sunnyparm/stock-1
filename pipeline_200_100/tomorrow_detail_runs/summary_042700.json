@@ -1,0 +1,16 @@
+{
+  "Code": "042700",
+  "Name": "한미반도체",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.46033315276273024,
+  "MeanRecall": 0.429866300535931,
+  "MeanF1": 0.42195063539270966,
+  "LatestProbability": 0.6057538986206055,
+  "FinalScore": 0.27884860195033856,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "273130",
+  "Name": "KODEX 종합채권(AA-이상)액티브",
+  "BestWindow": null,
+  "BestPeriod": null,
+  "BestTarget": null,
+  "MeanPrecision": null,
+  "MeanRecall": null,
+  "MeanF1": null,
+  "LatestProbability": null,
+  "FinalScore": null,
+  "SampleCount": 0,
+  "Rows": 0,
+  "Status": "failed",
+  "Error": "no valid configuration results"
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "004990",
+  "Name": "롯데지주",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.1886472703497875,
+  "MeanRecall": 0.10238120169673763,
+  "MeanF1": 0.11912211108369553,
+  "LatestProbability": 0.20960591733455658,
+  "FinalScore": 0.039541584154327306,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

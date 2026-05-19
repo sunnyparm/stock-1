@@ -1,0 +1,16 @@
+{
+  "Code": "034730",
+  "Name": "SK",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4979092359493363,
+  "MeanRecall": 0.3613593185021757,
+  "MeanF1": 0.383125285370179,
+  "LatestProbability": 0.5683768391609192,
+  "FinalScore": 0.2830000777179121,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

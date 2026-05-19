@@ -1,0 +1,16 @@
+{
+  "Code": "233740",
+  "Name": "KODEX 코스닥150레버리지",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4162078272604589,
+  "MeanRecall": 0.21925725247617658,
+  "MeanF1": 0.2805492471888829,
+  "LatestProbability": 0.6567209362983704,
+  "FinalScore": 0.273332394013199,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

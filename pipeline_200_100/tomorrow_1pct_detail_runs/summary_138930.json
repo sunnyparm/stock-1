@@ -1,0 +1,16 @@
+{
+  "Code": "138930",
+  "Name": "BNK금융지주",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.1733333333333333,
+  "MeanRecall": 0.009445378151260505,
+  "MeanF1": 0.01760082023239918,
+  "LatestProbability": 0.18997569382190704,
+  "FinalScore": 0.03292912026246388,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

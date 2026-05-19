@@ -1,0 +1,16 @@
+{
+  "Code": "139130",
+  "Name": "iM금융지주",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3314285714285714,
+  "MeanRecall": 0.0488372503382047,
+  "MeanF1": 0.07190278703219197,
+  "LatestProbability": 0.265636682510376,
+  "FinalScore": 0.0880395862034389,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

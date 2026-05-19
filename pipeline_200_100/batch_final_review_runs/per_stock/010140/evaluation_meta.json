@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T20:10:18.792931+00:00",
+  "status": "ok",
+  "ticker": "010140",
+  "feature_group": "atr",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\010140\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\010140\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\010140\\evaluation_report.csv",
+  "report": {
+    "Code": "010140",
+    "FeatureGroup": "atr",
+    "MeanPrecision": 0.7061130822747976,
+    "MeanRecall": 0.5937165661962507,
+    "MeanF1": 0.6070655148637556,
+    "LatestProbability": 0.6916782855987549,
+    "FinalScore": 0.4884030861866846,
+    "TradeCount": 668,
+    "WinRate": 0.4131736526946107,
+    "AvgTradeReturn": 0.2723268978009119,
+    "CumulativeReturn": 2.876132403370033,
+    "MaxDrawdown": -0.7793963460249943,
+    "Sharpe": 1.8738424745555624,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

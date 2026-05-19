@@ -1,0 +1,37 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-29T17:42:34.715589+00:00",
+  "status": "ok",
+  "ticker": "180640",
+  "start_date": "2020-01-01",
+  "feature_group": "gap",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "Gap"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\180640\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\180640\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\180640\\backtest_summary.csv",
+  "config": {
+    "window": 20,
+    "period": 15,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 15,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "180640",
+    "TradeCount": 760,
+    "WinRate": 0.40789473684210525,
+    "AvgTradeReturn": 0.12222592524864972,
+    "CumulativeReturn": 0.27672494432003614,
+    "MaxDrawdown": -0.8853058425578905,
+    "Sharpe": 0.7829184158069746,
+    "Status": "ok"
+  }
+}

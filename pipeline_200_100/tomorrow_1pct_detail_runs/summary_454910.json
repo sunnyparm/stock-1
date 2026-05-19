@@ -1,0 +1,16 @@
+{
+  "Code": "454910",
+  "Name": "두산로보틱스",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.1726984126984127,
+  "MeanRecall": 0.08524844720496895,
+  "MeanF1": 0.1117948717948718,
+  "LatestProbability": 0.5534797310829163,
+  "FinalScore": 0.09558507101876396,
+  "SampleCount": 576,
+  "Rows": 626,
+  "Status": "ok",
+  "Error": null
+}

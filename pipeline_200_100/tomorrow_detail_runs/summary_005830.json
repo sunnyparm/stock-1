@@ -1,0 +1,16 @@
+{
+  "Code": "005830",
+  "Name": "DB손해보험",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4791143486551411,
+  "MeanRecall": 0.43965322619525615,
+  "MeanF1": 0.44893384148429955,
+  "LatestProbability": 0.5761083364486694,
+  "FinalScore": 0.2760217703724011,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

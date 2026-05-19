@@ -1,0 +1,16 @@
+{
+  "Code": "028050",
+  "Name": "삼성E&A",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.741931995653499,
+  "MeanRecall": 0.539646436427569,
+  "MeanF1": 0.5654566619061427,
+  "LatestProbability": 0.8529874682426453,
+  "FinalScore": 0.6328586945806914,
+  "SampleCount": 1512,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

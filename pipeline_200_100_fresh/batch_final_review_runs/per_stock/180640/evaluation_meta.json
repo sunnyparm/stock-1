@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T17:42:34.740965+00:00",
+  "status": "ok",
+  "ticker": "180640",
+  "feature_group": "gap",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\180640\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\180640\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\180640\\evaluation_report.csv",
+  "report": {
+    "Code": "180640",
+    "FeatureGroup": "gap",
+    "MeanPrecision": 0.7511730511749182,
+    "MeanRecall": 0.6936933356298786,
+    "MeanF1": 0.6118995107900311,
+    "LatestProbability": 0.8385559916496277,
+    "FinalScore": 0.62990066282846,
+    "TradeCount": 760,
+    "WinRate": 0.4078947368421052,
+    "AvgTradeReturn": 0.1222259252486497,
+    "CumulativeReturn": 0.2767249443200361,
+    "MaxDrawdown": -0.8853058425578905,
+    "Sharpe": 0.7829184158069746,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

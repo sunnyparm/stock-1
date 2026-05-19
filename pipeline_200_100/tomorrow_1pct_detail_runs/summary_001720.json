@@ -1,0 +1,16 @@
+{
+  "Code": "001720",
+  "Name": "신영증권",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2,
+  "MeanRecall": 0.0022727272727272726,
+  "MeanF1": 0.00449438202247191,
+  "LatestProbability": 0.12799081206321716,
+  "FinalScore": 0.025598162412643434,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "180640",
+  "Name": "한진칼",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4743630723074778,
+  "MeanRecall": 0.447364595364015,
+  "MeanF1": 0.44178713766435296,
+  "LatestProbability": 0.5233708024024963,
+  "FinalScore": 0.24826778178367806,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

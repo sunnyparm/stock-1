@@ -1,0 +1,41 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-28T12:16:53.194332+00:00",
+  "status": "ok",
+  "ticker": "267270",
+  "start_date": "2020-01-01",
+  "feature_group": "base",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "RSI",
+    "MA20",
+    "Upper",
+    "Lower",
+    "Disparity"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\267270\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\267270\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\267270\\backtest_summary.csv",
+  "config": {
+    "window": 20,
+    "period": 15,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 15,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "267270",
+    "TradeCount": 872,
+    "WinRate": 0.41628440366972475,
+    "AvgTradeReturn": 0.29173254419803646,
+    "CumulativeReturn": 4.385300087132738,
+    "MaxDrawdown": -0.653439755596456,
+    "Sharpe": 1.915121248713467,
+    "Status": "ok"
+  }
+}

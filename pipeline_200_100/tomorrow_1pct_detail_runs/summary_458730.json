@@ -1,0 +1,16 @@
+{
+  "Code": "458730",
+  "Name": "TIGER 미국배당다우존스",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.05852631578947368,
+  "MeanRecall": 0.10238095238095238,
+  "MeanF1": 0.07444168734491316,
+  "LatestProbability": 0.06797610223293304,
+  "FinalScore": 0.003978390825422186,
+  "SampleCount": 673,
+  "Rows": 698,
+  "Status": "ok",
+  "Error": null
+}

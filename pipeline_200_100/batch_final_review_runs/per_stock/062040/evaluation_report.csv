@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+062040,rolling_correlation,0.7575757575757577,1.0,0.8565621370499419,0.913418710231781,0.691983871387713,66,0.3939393939393939,-0.3216275812914142,-0.2365042856296995,-0.3270890051545428,-0.6248013496646287,보류,model metrics are acceptable but trading performance is weak

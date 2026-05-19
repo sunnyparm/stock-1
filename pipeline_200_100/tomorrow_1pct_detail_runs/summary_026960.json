@@ -1,0 +1,16 @@
+{
+  "Code": "026960",
+  "Name": "동서",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3232432432432432,
+  "MeanRecall": 0.057150372642175915,
+  "MeanF1": 0.07723262268942302,
+  "LatestProbability": 0.1189323365688324,
+  "FinalScore": 0.03844407419900636,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

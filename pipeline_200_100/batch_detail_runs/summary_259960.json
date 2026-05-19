@@ -1,0 +1,16 @@
+{
+  "Code": "259960",
+  "Name": "크래프톤",
+  "BestWindow": 30,
+  "BestPeriod": 5,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.556723133607622,
+  "MeanRecall": 0.4293120141507238,
+  "MeanF1": 0.4368202502268891,
+  "LatestProbability": 0.4346611797809601,
+  "FinalScore": 0.24198593406524208,
+  "SampleCount": 1098,
+  "Rows": 1152,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "051910",
+  "Name": "LG화학",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7023475297820079,
+  "MeanRecall": 0.9226988966147402,
+  "MeanF1": 0.7921530014178526,
+  "LatestProbability": 0.5462798476219177,
+  "FinalScore": 0.3836783015469456,
+  "SampleCount": 1514,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

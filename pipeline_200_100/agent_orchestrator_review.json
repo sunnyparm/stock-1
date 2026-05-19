@@ -1,0 +1,34 @@
+{
+  "stage": "agent_orchestrator_review",
+  "selected_ticker": "402340",
+  "selected_name": "SK스퀘어",
+  "selected_feature_group": "cci",
+  "selected_window": 30,
+  "selected_period": 15,
+  "selected_target": 2.0,
+  "orchestrator_decision": "보류",
+  "reason": "feature group and tuning are both supported, but the final review remains hold because recall is weak and drawdown is still too meaningful for direct rollout",
+  "feature_group_review": {
+    "recommended_feature_group": "cci",
+    "decision": "keep"
+  },
+  "tuning_review": {
+    "recommended_window": 30,
+    "recommended_period": 15,
+    "recommended_target": 2.0,
+    "decision": "keep"
+  },
+  "performance_review": {
+    "decision": "보류",
+    "mean_precision": 0.9221,
+    "mean_recall": 0.4498,
+    "mean_f1": 0.45,
+    "latest_probability": 0.9875,
+    "final_score": 0.9106,
+    "trade_count": 286,
+    "win_rate": 0.5245,
+    "cumulative_return": 11.6529,
+    "max_drawdown": -0.3358,
+    "sharpe": 4.2485
+  }
+}

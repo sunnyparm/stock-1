@@ -1,0 +1,16 @@
+{
+  "Code": "272210",
+  "Name": "한화시스템",
+  "BestWindow": 10,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7102092034586314,
+  "MeanRecall": 0.8574723598932519,
+  "MeanF1": 0.7604865351901396,
+  "LatestProbability": 0.9525266885757446,
+  "FinalScore": 0.6764932207664675,
+  "SampleCount": 1509,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

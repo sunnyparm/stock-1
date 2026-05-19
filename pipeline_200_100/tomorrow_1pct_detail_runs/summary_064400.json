@@ -1,0 +1,16 @@
+{
+  "Code": "064400",
+  "Name": "LG씨엔에스",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.35514529914529913,
+  "MeanRecall": 0.41722222222222227,
+  "MeanF1": 0.33605061605061604,
+  "LatestProbability": 0.25644221901893616,
+  "FinalScore": 0.0910742485869644,
+  "SampleCount": 263,
+  "Rows": 303,
+  "Status": "ok",
+  "Error": null
+}

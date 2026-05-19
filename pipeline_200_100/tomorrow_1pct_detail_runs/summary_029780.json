@@ -1,0 +1,16 @@
+{
+  "Code": "029780",
+  "Name": "삼성카드",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.11666666666666665,
+  "MeanRecall": 0.009286412512218964,
+  "MeanF1": 0.01717171717171717,
+  "LatestProbability": 0.2226174920797348,
+  "FinalScore": 0.025972040742635726,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

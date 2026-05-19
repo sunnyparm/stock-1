@@ -1,0 +1,16 @@
+{
+  "Code": "120110",
+  "Name": "코오롱인더",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4090456602221308,
+  "MeanRecall": 0.14229180735519634,
+  "MeanF1": 0.1888492680348161,
+  "LatestProbability": 0.3025576174259186,
+  "FinalScore": 0.12375988037521973,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

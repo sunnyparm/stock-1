@@ -1,0 +1,16 @@
+{
+  "Code": "423160",
+  "Name": "KODEX KOFR금리액티브(합성)",
+  "BestWindow": null,
+  "BestPeriod": null,
+  "BestTarget": null,
+  "MeanPrecision": null,
+  "MeanRecall": null,
+  "MeanF1": null,
+  "LatestProbability": null,
+  "FinalScore": null,
+  "SampleCount": 0,
+  "Rows": 0,
+  "Status": "failed",
+  "Error": "no valid configuration results"
+}

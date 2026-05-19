@@ -1,0 +1,16 @@
+{
+  "Code": "307950",
+  "Name": "현대오토에버",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.323816815085314,
+  "MeanRecall": 0.17388847541875088,
+  "MeanF1": 0.1794249504808511,
+  "LatestProbability": 0.4536544978618622,
+  "FinalScore": 0.14690095464675562,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

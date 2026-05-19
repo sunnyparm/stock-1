@@ -1,0 +1,16 @@
+{
+  "Code": "005385",
+  "Name": "현대차우",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.5621148459383754,
+  "MeanRecall": 0.06436158161613982,
+  "MeanF1": 0.10628643536794616,
+  "LatestProbability": 0.6552111506462097,
+  "FinalScore": 0.3683039150025998,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "360750",
+  "Name": "TIGER 미국S&P500",
+  "BestWindow": 20,
+  "BestPeriod": 10,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.5705605070310952,
+  "MeanRecall": 0.4131766354526719,
+  "MeanF1": 0.40729239816652535,
+  "LatestProbability": 0.7153338193893433,
+  "FinalScore": 0.40814122668727354,
+  "SampleCount": 1354,
+  "Rows": 1403,
+  "Status": "ok",
+  "Error": null
+}

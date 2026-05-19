@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T22:19:26.911042+00:00",
+  "status": "ok",
+  "ticker": "033780",
+  "feature_group": "bollinger",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\033780\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\033780\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\033780\\evaluation_report.csv",
+  "report": {
+    "Code": "033780",
+    "FeatureGroup": "bollinger",
+    "MeanPrecision": 0.5870746088085349,
+    "MeanRecall": 0.5027009042116956,
+    "MeanF1": 0.433636738993565,
+    "LatestProbability": 0.961898148059845,
+    "FinalScore": 0.5647059789858877,
+    "TradeCount": 488,
+    "WinRate": 0.4672131147540984,
+    "AvgTradeReturn": 0.2758998006493245,
+    "CumulativeReturn": 2.2611805196332893,
+    "MaxDrawdown": -0.6294141743921942,
+    "Sharpe": 2.3421613517777584,
+    "Decision": "추가 검증",
+    "Reason": "trading result is positive but model precision is weak"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "175330",
+  "Name": "JB금융지주",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3367521367521367,
+  "MeanRecall": 0.10934253246753248,
+  "MeanF1": 0.12975564316755459,
+  "LatestProbability": 0.25316494703292847,
+  "FinalScore": 0.08525383686408018,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

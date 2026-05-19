@@ -1,0 +1,16 @@
+{
+  "Code": "001040",
+  "Name": "CJ",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4052910052910053,
+  "MeanRecall": 0.046850515674045086,
+  "MeanF1": 0.07311323083828976,
+  "LatestProbability": 0.2840689420700073,
+  "FinalScore": 0.11513058710350561,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

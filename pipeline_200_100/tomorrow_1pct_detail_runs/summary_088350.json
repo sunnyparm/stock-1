@@ -1,0 +1,16 @@
+{
+  "Code": "088350",
+  "Name": "한화생명",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.26330261136712746,
+  "MeanRecall": 0.060857113316790744,
+  "MeanF1": 0.093533007791981,
+  "LatestProbability": 0.7261242270469666,
+  "FinalScore": 0.19119040515840324,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

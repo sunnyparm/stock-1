@@ -1,0 +1,16 @@
+{
+  "Code": "036570",
+  "Name": "NC",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2836178090433656,
+  "MeanRecall": 0.1539472034418906,
+  "MeanF1": 0.185086463870688,
+  "LatestProbability": 0.2851833403110504,
+  "FinalScore": 0.08088307415468864,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

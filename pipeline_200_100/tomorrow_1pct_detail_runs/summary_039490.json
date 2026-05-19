@@ -1,0 +1,16 @@
+{
+  "Code": "039490",
+  "Name": "키움증권",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.5009576880397549,
+  "MeanRecall": 0.16471862714400026,
+  "MeanF1": 0.158081104403465,
+  "LatestProbability": 0.49399295449256897,
+  "FinalScore": 0.24746956839052522,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

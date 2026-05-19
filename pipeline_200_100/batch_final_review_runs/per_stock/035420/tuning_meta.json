@@ -1,0 +1,50 @@
+{
+  "stage": "hyperparameter_tuning",
+  "created_at": "2026-04-28T19:18:11.549376+00:00",
+  "status": "ok",
+  "ticker": "035420",
+  "start_date": "2020-01-01",
+  "feature_group": "adx",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "PlusDI14",
+    "MinusDI14",
+    "ADX14"
+  ],
+  "windows": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "periods": [
+    5,
+    10,
+    15
+  ],
+  "targets": [
+    2.0,
+    3.0,
+    5.0
+  ],
+  "n_splits": 5,
+  "top_n": 10,
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\035420\\tuning_results.csv",
+  "best_row": {
+    "window": 10.0,
+    "period": 15.0,
+    "target": 2.0,
+    "mean_precision": 0.643147883303612,
+    "mean_recall": 0.8379704058163805,
+    "mean_f1": 0.7242179547980033,
+    "mean_pred_positive_rate": 0.8218340611353712,
+    "mean_actual_positive_rate": 0.6296943231441048,
+    "latest_probability": 0.7625746726989746,
+    "final_score": 0.4904482866072902,
+    "sample_count": 1501.0
+  }
+}

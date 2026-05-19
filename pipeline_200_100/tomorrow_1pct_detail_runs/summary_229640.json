@@ -1,0 +1,16 @@
+{
+  "Code": "229640",
+  "Name": "LS에코에너지",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.22683982683982684,
+  "MeanRecall": 0.04199110671936759,
+  "MeanF1": 0.0684998900336666,
+  "LatestProbability": 0.4143853485584259,
+  "FinalScore": 0.09399910071195462,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

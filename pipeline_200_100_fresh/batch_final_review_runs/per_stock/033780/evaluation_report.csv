@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+033780,bollinger,0.5870746088085349,0.5027009042116956,0.433636738993565,0.961898148059845,0.5647059789858877,488,0.4672131147540984,0.2758998006493245,2.2611805196332893,-0.6294141743921942,2.3421613517777584,추가 검증,trading result is positive but model precision is weak

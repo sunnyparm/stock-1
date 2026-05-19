@@ -1,0 +1,16 @@
+{
+  "Code": "352820",
+  "Name": "하이브",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7402560233575615,
+  "MeanRecall": 0.8377170634071668,
+  "MeanF1": 0.7752365784462508,
+  "LatestProbability": 0.9399296641349792,
+  "FinalScore": 0.6957885954083681,
+  "SampleCount": 1305,
+  "Rows": 1359,
+  "Status": "ok",
+  "Error": null
+}

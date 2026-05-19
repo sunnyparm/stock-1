@@ -1,0 +1,2 @@
+﻿Code,FeatureGroup,MeanPrecision,MeanRecall,MeanF1,LatestProbability,FinalScore,TradeCount,WinRate,AvgTradeReturn,CumulativeReturn,MaxDrawdown,Sharpe,Decision,Reason
+016360,bollinger,0.6551454158715488,0.4944868329690547,0.4681176103260727,0.9737040996551514,0.6379177773044061,545,0.3944954128440367,-0.1439179471232719,-0.6389127072632045,-0.9491558920498342,-1.1503681988916563,보류,model metrics are acceptable but trading performance is weak

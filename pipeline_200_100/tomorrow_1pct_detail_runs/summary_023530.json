@@ -1,0 +1,16 @@
+{
+  "Code": "023530",
+  "Name": "롯데쇼핑",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.38494172494172496,
+  "MeanRecall": 0.17756731400694248,
+  "MeanF1": 0.15302669509703717,
+  "LatestProbability": 0.29319149255752563,
+  "FinalScore": 0.11286163888333284,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

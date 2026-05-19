@@ -1,0 +1,16 @@
+{
+  "Code": "326030",
+  "Name": "SK바이오팜",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4228571428571429,
+  "MeanRecall": 0.05070852644623136,
+  "MeanF1": 0.087834598580885,
+  "LatestProbability": 0.28403034806251526,
+  "FinalScore": 0.12010426146643503,
+  "SampleCount": 1380,
+  "Rows": 1430,
+  "Status": "ok",
+  "Error": null
+}

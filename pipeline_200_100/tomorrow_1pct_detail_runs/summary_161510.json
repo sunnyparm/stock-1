@@ -1,0 +1,16 @@
+{
+  "Code": "161510",
+  "Name": "PLUS 고배당주",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.16952380952380952,
+  "MeanRecall": 0.10031056837026986,
+  "MeanF1": 0.12365673542144132,
+  "LatestProbability": 0.2123340368270874,
+  "FinalScore": 0.03599567481449672,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "064350",
+  "Name": "현대로템",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.32852833441068735,
+  "MeanRecall": 0.13453864066910767,
+  "MeanF1": 0.1571935858529092,
+  "LatestProbability": 0.7592071890830994,
+  "FinalScore": 0.2494210733020904,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

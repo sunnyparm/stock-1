@@ -1,0 +1,16 @@
+{
+  "Code": "000100",
+  "Name": "유한양행",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.48247865390655004,
+  "MeanRecall": 0.41212244764148326,
+  "MeanF1": 0.3962754653583411,
+  "LatestProbability": 0.5942469239234924,
+  "FinalScore": 0.2867114559427147,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

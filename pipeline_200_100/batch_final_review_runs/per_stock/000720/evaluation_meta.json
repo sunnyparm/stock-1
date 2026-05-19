@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T13:22:11.788490+00:00",
+  "status": "ok",
+  "ticker": "000720",
+  "feature_group": "cci",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\000720\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\000720\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\000720\\evaluation_report.csv",
+  "report": {
+    "Code": "000720",
+    "FeatureGroup": "cci",
+    "MeanPrecision": 0.6926446157363509,
+    "MeanRecall": 0.6971036541935189,
+    "MeanF1": 0.6061828957654773,
+    "LatestProbability": 0.9578273892402648,
+    "FinalScore": 0.6634339839620755,
+    "TradeCount": 753,
+    "WinRate": 0.3572377158034528,
+    "AvgTradeReturn": -0.1355075790780081,
+    "CumulativeReturn": -0.7501659935400877,
+    "MaxDrawdown": -0.9593342651754866,
+    "Sharpe": -1.1876306335503413,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

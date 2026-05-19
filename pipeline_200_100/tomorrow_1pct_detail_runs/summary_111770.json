@@ -1,0 +1,16 @@
+{
+  "Code": "111770",
+  "Name": "영원무역",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.33749561503851144,
+  "MeanRecall": 0.18282984672742336,
+  "MeanF1": 0.21102309095946423,
+  "LatestProbability": 0.5337119102478027,
+  "FinalScore": 0.180125429402461,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

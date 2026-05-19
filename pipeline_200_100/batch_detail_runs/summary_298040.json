@@ -1,0 +1,16 @@
+{
+  "Code": "298040",
+  "Name": "효성중공업",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7789582026664095,
+  "MeanRecall": 0.7722292596984646,
+  "MeanF1": 0.7306413349358715,
+  "LatestProbability": 0.9847692251205444,
+  "FinalScore": 0.7670940656410921,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

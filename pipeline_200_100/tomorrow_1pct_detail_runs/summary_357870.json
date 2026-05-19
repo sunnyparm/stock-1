@@ -1,0 +1,16 @@
+{
+  "Code": "357870",
+  "Name": "TIGER CD금리투자KIS(합성)",
+  "BestWindow": null,
+  "BestPeriod": null,
+  "BestTarget": null,
+  "MeanPrecision": null,
+  "MeanRecall": null,
+  "MeanF1": null,
+  "LatestProbability": null,
+  "FinalScore": null,
+  "SampleCount": 0,
+  "Rows": 0,
+  "Status": "failed",
+  "Error": "no valid configuration results"
+}

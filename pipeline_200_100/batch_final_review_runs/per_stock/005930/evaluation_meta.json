@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T16:37:22.207130+00:00",
+  "status": "ok",
+  "ticker": "005930",
+  "feature_group": "rsi",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\005930\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\005930\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\005930\\evaluation_report.csv",
+  "report": {
+    "Code": "005930",
+    "FeatureGroup": "rsi",
+    "MeanPrecision": 0.6133525726030709,
+    "MeanRecall": 0.7274353681569737,
+    "MeanF1": 0.6249706588955941,
+    "LatestProbability": 0.964744508266449,
+    "FinalScore": 0.591728526049911,
+    "TradeCount": 809,
+    "WinRate": 0.3856613102595797,
+    "AvgTradeReturn": 0.1398158378260288,
+    "CumulativeReturn": 1.2072903027117503,
+    "MaxDrawdown": -0.8566036813902245,
+    "Sharpe": 1.3687173511932025,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

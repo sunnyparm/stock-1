@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-28T19:44:00.052317+00:00",
+  "status": "ok",
+  "ticker": "011200",
+  "feature_group": "gap",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\011200\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\011200\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\011200\\evaluation_report.csv",
+  "report": {
+    "Code": "011200",
+    "FeatureGroup": "gap",
+    "MeanPrecision": 0.6901568718121962,
+    "MeanRecall": 0.9357892775510148,
+    "MeanF1": 0.7919973458558118,
+    "LatestProbability": 0.7789739966392517,
+    "FinalScore": 0.5376142567435902,
+    "TradeCount": 1036,
+    "WinRate": 0.4121621621621621,
+    "AvgTradeReturn": 0.0606376122465072,
+    "CumulativeReturn": -0.1654577100711766,
+    "MaxDrawdown": -0.9502228126340496,
+    "Sharpe": 0.4912657040121821,
+    "Decision": "보류",
+    "Reason": "model metrics are acceptable but trading performance is weak"
+  }
+}

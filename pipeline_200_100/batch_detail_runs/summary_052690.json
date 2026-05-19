@@ -1,0 +1,16 @@
+{
+  "Code": "052690",
+  "Name": "한전기술",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7715003620053558,
+  "MeanRecall": 0.7977909444269355,
+  "MeanF1": 0.7657984592515958,
+  "LatestProbability": 0.8962053060531616,
+  "FinalScore": 0.6914227180511349,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

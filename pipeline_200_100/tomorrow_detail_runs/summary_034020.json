@@ -1,0 +1,16 @@
+{
+  "Code": "034020",
+  "Name": "두산에너빌리티",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4815151541424476,
+  "MeanRecall": 0.32976458304120265,
+  "MeanF1": 0.36376251526251524,
+  "LatestProbability": 0.48556891083717346,
+  "FinalScore": 0.23380878894854198,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

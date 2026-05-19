@@ -1,0 +1,38 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-28T15:22:53.562441+00:00",
+  "status": "ok",
+  "ticker": "102110",
+  "start_date": "2020-01-01",
+  "feature_group": "stochastic",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "StochK14",
+    "StochD3"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\102110\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\102110\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\102110\\backtest_summary.csv",
+  "config": {
+    "window": 30,
+    "period": 10,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 10,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "102110",
+    "TradeCount": 368,
+    "WinRate": 0.5081521739130435,
+    "AvgTradeReturn": 0.37866218940879015,
+    "CumulativeReturn": 2.4680816698237784,
+    "MaxDrawdown": -0.3830656267233692,
+    "Sharpe": 2.5677359269527447,
+    "Status": "ok"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "004020",
+  "Name": "현대제철",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.38518372201690665,
+  "MeanRecall": 0.13515694764868483,
+  "MeanF1": 0.18347019453168542,
+  "LatestProbability": 0.49427804350852966,
+  "FinalScore": 0.19038785650985,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

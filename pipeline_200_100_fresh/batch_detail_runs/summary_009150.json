@@ -1,0 +1,16 @@
+{
+  "Code": "009150",
+  "Name": "삼성전기",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6948868304672683,
+  "MeanRecall": 0.834372672730027,
+  "MeanF1": 0.7329547880532639,
+  "LatestProbability": 0.9864288568496704,
+  "FinalScore": 0.6854564218177182,
+  "SampleCount": 1499,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

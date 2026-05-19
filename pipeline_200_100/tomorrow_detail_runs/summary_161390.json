@@ -1,0 +1,16 @@
+{
+  "Code": "161390",
+  "Name": "한국타이어앤테크놀로지",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4788787868911541,
+  "MeanRecall": 0.4748778882045084,
+  "MeanF1": 0.4541075171281121,
+  "LatestProbability": 0.5118681192398071,
+  "FinalScore": 0.24512278398981546,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

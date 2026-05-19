@@ -1,0 +1,16 @@
+{
+  "Code": "000270",
+  "Name": "기아",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6989989860241405,
+  "MeanRecall": 0.7852644087938205,
+  "MeanF1": 0.7033807057871199,
+  "LatestProbability": 0.8898100852966309,
+  "FinalScore": 0.621976347376399,
+  "SampleCount": 1512,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

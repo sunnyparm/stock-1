@@ -1,0 +1,16 @@
+{
+  "Code": "011170",
+  "Name": "롯데케미칼",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.385079365079365,
+  "MeanRecall": 0.1177885266953762,
+  "MeanF1": 0.1678337247796519,
+  "LatestProbability": 0.1987086534500122,
+  "FinalScore": 0.07651860210630627,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "096770",
+  "Name": "SK이노베이션",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6720177102837414,
+  "MeanRecall": 0.9343342949186102,
+  "MeanF1": 0.7790572037447617,
+  "LatestProbability": 0.7405949831008911,
+  "FinalScore": 0.49769294479108694,
+  "SampleCount": 1512,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

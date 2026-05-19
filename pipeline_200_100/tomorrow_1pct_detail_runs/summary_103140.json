@@ -1,0 +1,16 @@
+{
+  "Code": "103140",
+  "Name": "풍산",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3095248396620177,
+  "MeanRecall": 0.15661435018881828,
+  "MeanF1": 0.14143864279044344,
+  "LatestProbability": 0.36783427000045776,
+  "FinalScore": 0.11385384344408703,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

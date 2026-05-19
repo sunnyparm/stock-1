@@ -1,0 +1,16 @@
+{
+  "Code": "395270",
+  "Name": "HANARO Fn K-반도체",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4,
+  "MeanRecall": 0.032279420713155656,
+  "MeanF1": 0.058440791490061525,
+  "LatestProbability": 0.240145742893219,
+  "FinalScore": 0.0960582971572876,
+  "SampleCount": 1132,
+  "Rows": 1162,
+  "Status": "ok",
+  "Error": null
+}

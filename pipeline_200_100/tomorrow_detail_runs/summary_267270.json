@@ -1,0 +1,16 @@
+{
+  "Code": "267270",
+  "Name": "HD건설기계",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.46458742437784234,
+  "MeanRecall": 0.3843188357357016,
+  "MeanF1": 0.3970266927455778,
+  "LatestProbability": 0.6175576448440552,
+  "FinalScore": 0.2869095156229459,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

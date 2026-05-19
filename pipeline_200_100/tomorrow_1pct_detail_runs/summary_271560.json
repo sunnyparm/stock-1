@@ -1,0 +1,16 @@
+{
+  "Code": "271560",
+  "Name": "오리온",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.201984126984127,
+  "MeanRecall": 0.03625999000999001,
+  "MeanF1": 0.05285604387572964,
+  "LatestProbability": 0.2518508732318878,
+  "FinalScore": 0.050869878759932895,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

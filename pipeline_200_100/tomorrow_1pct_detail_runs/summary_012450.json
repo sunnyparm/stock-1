@@ -1,0 +1,16 @@
+{
+  "Code": "012450",
+  "Name": "한화에어로스페이스",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3145376279447888,
+  "MeanRecall": 0.3968225493563966,
+  "MeanF1": 0.3328214067407228,
+  "LatestProbability": 0.33174312114715576,
+  "FinalScore": 0.10434569441262707,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

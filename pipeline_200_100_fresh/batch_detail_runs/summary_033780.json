@@ -1,0 +1,16 @@
+{
+  "Code": "033780",
+  "Name": "KT&G",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.5792264383445864,
+  "MeanRecall": 0.5188466020445999,
+  "MeanF1": 0.458511046565339,
+  "LatestProbability": 0.9251172542572021,
+  "FinalScore": 0.5358523722345224,
+  "SampleCount": 1499,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

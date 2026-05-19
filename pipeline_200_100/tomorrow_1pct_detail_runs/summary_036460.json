@@ -1,0 +1,16 @@
+{
+  "Code": "036460",
+  "Name": "한국가스공사",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.33654135338345864,
+  "MeanRecall": 0.08715863625421513,
+  "MeanF1": 0.13438448760285662,
+  "LatestProbability": 0.24578674137592316,
+  "FinalScore": 0.08271740258636331,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

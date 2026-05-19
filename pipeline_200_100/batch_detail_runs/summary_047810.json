@@ -1,0 +1,16 @@
+{
+  "Code": "047810",
+  "Name": "한국항공우주",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7737436959176089,
+  "MeanRecall": 0.528179224001036,
+  "MeanF1": 0.49463959396338264,
+  "LatestProbability": 0.9526670575141907,
+  "FinalScore": 0.7371201300599832,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "017800",
+  "Name": "현대엘리베이터",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.34464138012525114,
+  "MeanRecall": 0.2011421128953777,
+  "MeanF1": 0.12006577189942694,
+  "LatestProbability": 0.33280813694000244,
+  "FinalScore": 0.11469945563191601,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

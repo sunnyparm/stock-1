@@ -1,0 +1,16 @@
+{
+  "Code": "004800",
+  "Name": "효성",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.23006355346780877,
+  "MeanRecall": 0.08321273720367138,
+  "MeanF1": 0.1085381414701803,
+  "LatestProbability": 0.4165809154510498,
+  "FinalScore": 0.09584008571554133,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

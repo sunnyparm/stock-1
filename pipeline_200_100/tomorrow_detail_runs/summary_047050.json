@@ -1,0 +1,16 @@
+{
+  "Code": "047050",
+  "Name": "포스코인터내셔널",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 0.1,
+  "MeanPrecision": 0.4384614340094647,
+  "MeanRecall": 0.35545410301385255,
+  "MeanF1": 0.33355784629040325,
+  "LatestProbability": 0.45844629406929016,
+  "FinalScore": 0.2010110195139457,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

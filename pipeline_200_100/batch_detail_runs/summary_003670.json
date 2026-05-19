@@ -1,0 +1,16 @@
+{
+  "Code": "003670",
+  "Name": "포스코퓨처엠",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7170268831139855,
+  "MeanRecall": 0.8038079772953578,
+  "MeanF1": 0.7397364841992929,
+  "LatestProbability": 0.9120928049087524,
+  "FinalScore": 0.6539950610144153,
+  "SampleCount": 1512,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

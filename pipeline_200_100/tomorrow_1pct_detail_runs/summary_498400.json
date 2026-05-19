@@ -1,0 +1,16 @@
+{
+  "Code": "498400",
+  "Name": "KODEX 200타겟위클리커버드콜",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3466666666666667,
+  "MeanRecall": 0.2727272727272727,
+  "MeanF1": 0.22857142857142856,
+  "LatestProbability": 0.2525250017642975,
+  "FinalScore": 0.08754200061162314,
+  "SampleCount": 292,
+  "Rows": 342,
+  "Status": "ok",
+  "Error": null
+}

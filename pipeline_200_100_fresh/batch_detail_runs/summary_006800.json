@@ -1,0 +1,16 @@
+{
+  "Code": "006800",
+  "Name": "미래에셋증권",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 3.0,
+  "MeanPrecision": 0.687905831834432,
+  "MeanRecall": 0.5222062524539306,
+  "MeanF1": 0.4381224454459942,
+  "LatestProbability": 0.9595417976379395,
+  "FinalScore": 0.6600743984840329,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

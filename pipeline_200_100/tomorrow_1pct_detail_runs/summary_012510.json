@@ -1,0 +1,16 @@
+{
+  "Code": "012510",
+  "Name": "더존비즈온",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.29401900781211127,
+  "MeanRecall": 0.0794952890247008,
+  "MeanF1": 0.10173952935649241,
+  "LatestProbability": 0.0965157076716423,
+  "FinalScore": 0.028377452607900047,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

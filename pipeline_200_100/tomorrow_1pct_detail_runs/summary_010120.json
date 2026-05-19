@@ -1,0 +1,16 @@
+{
+  "Code": "010120",
+  "Name": "LS ELECTRIC",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.32027513227513227,
+  "MeanRecall": 0.06592779774383548,
+  "MeanF1": 0.1006860444228106,
+  "LatestProbability": 0.7206284403800964,
+  "FinalScore": 0.23079936906395765,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

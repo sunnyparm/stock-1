@@ -1,0 +1,16 @@
+{
+  "Code": "310970",
+  "Name": "TIGER MSCI Korea TR",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.13333333333333333,
+  "MeanRecall": 0.015552325581395349,
+  "MeanF1": 0.027755102040816326,
+  "LatestProbability": 0.5843653678894043,
+  "FinalScore": 0.0779153823852539,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

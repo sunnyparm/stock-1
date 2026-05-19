@@ -1,0 +1,16 @@
+{
+  "Code": "302440",
+  "Name": "SK바이오사이언스",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4579365079365079,
+  "MeanRecall": 0.04754112554112554,
+  "MeanF1": 0.07503871296472678,
+  "LatestProbability": 0.28104108572006226,
+  "FinalScore": 0.1286989733813301,
+  "SampleCount": 1226,
+  "Rows": 1256,
+  "Status": "ok",
+  "Error": null
+}

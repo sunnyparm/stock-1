@@ -1,0 +1,5 @@
+﻿window,period,target,mean_precision,mean_recall,mean_f1,mean_pred_positive_rate,mean_actual_positive_rate,latest_probability,final_score,sample_count,Code,Name,Status,Error
+30,1,1.0,,,,,,,,0,439260,대한조선,failed,metric calculation failed
+5,1,1.0,0.1,0.04444444444444444,0.06153846153846154,0.03809523809523809,0.30476190476190473,0.0719079077243805,0.00719079077243805,157,439260,대한조선,ok,
+10,1,1.0,0.0,0.0,0.0,0.0,0.275,0.03067428432404995,0.0,152,439260,대한조선,ok,
+20,1,1.0,0.0,0.0,0.0,0.0,0.5,0.03752251714468002,0.0,142,439260,대한조선,ok,

@@ -1,0 +1,16 @@
+{
+  "Code": "069500",
+  "Name": "KODEX 200",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7049503161698283,
+  "MeanRecall": 0.540503595832063,
+  "MeanF1": 0.4252402270608667,
+  "LatestProbability": 0.9829254150390625,
+  "FinalScore": 0.6929135821031468,
+  "SampleCount": 1489,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

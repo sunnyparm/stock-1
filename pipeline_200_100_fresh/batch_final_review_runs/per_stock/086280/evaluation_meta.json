@@ -1,0 +1,27 @@
+{
+  "stage": "performance_evaluation",
+  "created_at": "2026-04-29T19:31:54.004747+00:00",
+  "status": "ok",
+  "ticker": "086280",
+  "feature_group": "sma",
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\086280\\tuning_results.csv",
+  "backtest_summary_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\086280\\backtest_summary.csv",
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100_fresh\\batch_final_review_runs\\per_stock\\086280\\evaluation_report.csv",
+  "report": {
+    "Code": "086280",
+    "FeatureGroup": "sma",
+    "MeanPrecision": 0.6551232186233389,
+    "MeanRecall": 0.6690411415177935,
+    "MeanF1": 0.5741210542388531,
+    "LatestProbability": 0.9103346467018129,
+    "FinalScore": 0.5963813637716316,
+    "TradeCount": 761,
+    "WinRate": 0.4086727989487516,
+    "AvgTradeReturn": 0.2236970005082224,
+    "CumulativeReturn": 2.592911475207907,
+    "MaxDrawdown": -0.7794590027012512,
+    "Sharpe": 1.8383877440608012,
+    "Decision": "보류",
+    "Reason": "both model and trading metrics need improvement"
+  }
+}

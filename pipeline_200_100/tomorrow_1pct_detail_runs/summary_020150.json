@@ -1,0 +1,16 @@
+{
+  "Code": "020150",
+  "Name": "롯데에너지머티리얼즈",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3447329105003524,
+  "MeanRecall": 0.33141882728099403,
+  "MeanF1": 0.32575666112144563,
+  "LatestProbability": 0.41742077469825745,
+  "FinalScore": 0.14389867856504213,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

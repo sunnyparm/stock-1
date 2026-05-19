@@ -1,0 +1,16 @@
+{
+  "Code": "086790",
+  "Name": "하나금융지주",
+  "BestWindow": 10,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.6841537057144389,
+  "MeanRecall": 0.8732500922698401,
+  "MeanF1": 0.7617709271109255,
+  "LatestProbability": 0.9466848969459534,
+  "FinalScore": 0.6476779803894657,
+  "SampleCount": 1509,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

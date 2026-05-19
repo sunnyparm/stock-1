@@ -1,0 +1,16 @@
+{
+  "Code": "011200",
+  "Name": "HMM",
+  "BestWindow": 20,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7123910034349992,
+  "MeanRecall": 0.7888466036304952,
+  "MeanF1": 0.7358733606302833,
+  "LatestProbability": 0.5410522818565369,
+  "FinalScore": 0.3854407779825743,
+  "SampleCount": 1497,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "000880",
+  "Name": "한화",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2944644766997708,
+  "MeanRecall": 0.11011914813772399,
+  "MeanF1": 0.14491404959965742,
+  "LatestProbability": 0.40245410799980164,
+  "FinalScore": 0.11850843830783464,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

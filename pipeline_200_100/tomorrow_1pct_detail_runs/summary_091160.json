@@ -1,0 +1,16 @@
+{
+  "Code": "091160",
+  "Name": "KODEX 반도체",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.39577998712538437,
+  "MeanRecall": 0.14502924368965472,
+  "MeanF1": 0.19898517189302067,
+  "LatestProbability": 0.6091539859771729,
+  "FinalScore": 0.24109095672742203,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

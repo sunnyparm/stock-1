@@ -1,0 +1,16 @@
+{
+  "Code": "082740",
+  "Name": "한화엔진",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7475849623093351,
+  "MeanRecall": 0.594976977156552,
+  "MeanF1": 0.6016095811080762,
+  "LatestProbability": 0.8549333810806274,
+  "FinalScore": 0.6391353394721533,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

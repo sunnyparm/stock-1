@@ -1,0 +1,16 @@
+{
+  "Code": "007340",
+  "Name": "DN오토모티브",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.36928515928515926,
+  "MeanRecall": 0.10990707659976284,
+  "MeanF1": 0.14502935584794036,
+  "LatestProbability": 0.3148787021636963,
+  "FinalScore": 0.1162800316840248,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

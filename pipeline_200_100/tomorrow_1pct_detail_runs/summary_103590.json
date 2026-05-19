@@ -1,0 +1,16 @@
+{
+  "Code": "103590",
+  "Name": "일진전기",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3494551529932629,
+  "MeanRecall": 0.25328728260664424,
+  "MeanF1": 0.23179936418226776,
+  "LatestProbability": 0.7566789388656616,
+  "FinalScore": 0.2644253543480796,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

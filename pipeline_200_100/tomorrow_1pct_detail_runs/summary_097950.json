@@ -1,0 +1,16 @@
+{
+  "Code": "097950",
+  "Name": "CJ제일제당",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2771748492678725,
+  "MeanRecall": 0.19441248467662822,
+  "MeanF1": 0.17604325372624766,
+  "LatestProbability": 0.34744182229042053,
+  "FinalScore": 0.09630213472270226,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

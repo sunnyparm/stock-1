@@ -1,0 +1,16 @@
+{
+  "Code": "011790",
+  "Name": "SKC",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.41796396396396396,
+  "MeanRecall": 0.19803241031011085,
+  "MeanF1": 0.23459224274115548,
+  "LatestProbability": 0.39559075236320496,
+  "FinalScore": 0.165342678965212,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

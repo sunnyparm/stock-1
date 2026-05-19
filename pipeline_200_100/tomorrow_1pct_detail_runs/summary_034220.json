@@ -1,0 +1,16 @@
+{
+  "Code": "034220",
+  "Name": "LG디스플레이",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.34740529740529735,
+  "MeanRecall": 0.10844218041085815,
+  "MeanF1": 0.13591661956158027,
+  "LatestProbability": 0.26860514283180237,
+  "FinalScore": 0.09331484953007467,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

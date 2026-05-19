@@ -1,0 +1,16 @@
+{
+  "Code": "402340",
+  "Name": "SK스퀘어",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.43776223776223777,
+  "MeanRecall": 0.10044952011812476,
+  "MeanF1": 0.14866166985231477,
+  "LatestProbability": 0.8401851654052734,
+  "FinalScore": 0.36780133814244836,
+  "SampleCount": 1052,
+  "Rows": 1082,
+  "Status": "ok",
+  "Error": null
+}

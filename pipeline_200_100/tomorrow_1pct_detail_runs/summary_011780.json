@@ -1,0 +1,16 @@
+{
+  "Code": "011780",
+  "Name": "금호석유화학",
+  "BestWindow": 20,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.2774527518517288,
+  "MeanRecall": 0.18625511867099442,
+  "MeanF1": 0.17148137864555774,
+  "LatestProbability": 0.43639495968818665,
+  "FinalScore": 0.12107898245971165,
+  "SampleCount": 1514,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

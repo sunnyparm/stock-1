@@ -1,0 +1,5 @@
+﻿Code,Name,window,period,target,mean_precision,mean_recall,mean_f1,mean_pred_positive_rate,mean_actual_positive_rate,latest_probability,final_score,sample_count,Status,Error
+488770,KODEX 머니마켓액티브,5,1,0.1,,,,,,,,0,failed,label has a single class
+488770,KODEX 머니마켓액티브,10,1,0.1,,,,,,,,0,failed,label has a single class
+488770,KODEX 머니마켓액티브,20,1,0.1,,,,,,,,0,failed,label has a single class
+488770,KODEX 머니마켓액티브,30,1,0.1,,,,,,,,0,failed,label has a single class

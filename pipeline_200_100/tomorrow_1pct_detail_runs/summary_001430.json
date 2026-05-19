@@ -1,0 +1,16 @@
+{
+  "Code": "001430",
+  "Name": "세아베스틸지주",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.43848308872699115,
+  "MeanRecall": 0.11371817297469014,
+  "MeanF1": 0.16500848795249054,
+  "LatestProbability": 0.46297189593315125,
+  "FinalScore": 0.20300534692255928,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

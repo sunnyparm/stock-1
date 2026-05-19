@@ -1,0 +1,16 @@
+{
+  "Code": "010950",
+  "Name": "S-Oil",
+  "BestWindow": 5,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.5934270930502392,
+  "MeanRecall": 0.561770238140504,
+  "MeanF1": 0.521173536072817,
+  "LatestProbability": 0.5898318886756897,
+  "FinalScore": 0.35002222308514686,
+  "SampleCount": 1514,
+  "Rows": 1553,
+  "Status": "ok",
+  "Error": null
+}

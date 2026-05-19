@@ -30,3 +30,8 @@ The orchestrator is the final review agent in the live Codex runtime.
 - Do not promote on `FinalScore` alone
 - Do not override weak `MeanPrecision` with a single strong trading run
 - Prefer `보류` or `추가 검증` when evidence conflicts
+## Execution Policy
+
+- If the upstream pipeline already generated `agent_runtime_manifest.json`, finish the review path in the same turn whenever possible.
+- Do not stop at an intermediate pending state just to ask the user whether to continue.
+- Read the specialist judgments, write the final conclusion, and update the final decision artifact before returning unless execution is blocked.

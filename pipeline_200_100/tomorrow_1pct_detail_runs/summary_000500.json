@@ -1,0 +1,16 @@
+{
+  "Code": "000500",
+  "Name": "가온전선",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4889393939393939,
+  "MeanRecall": 0.0897796144600714,
+  "MeanF1": 0.13388883419678493,
+  "LatestProbability": 0.4931896924972534,
+  "FinalScore": 0.24113986934676312,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

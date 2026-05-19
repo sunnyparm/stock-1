@@ -1,0 +1,16 @@
+{
+  "Code": "000660",
+  "Name": "SK하이닉스",
+  "BestWindow": 30,
+  "BestPeriod": 15,
+  "BestTarget": 2.0,
+  "MeanPrecision": 0.7396113340345682,
+  "MeanRecall": 0.5931886352572895,
+  "MeanF1": 0.6018689200953329,
+  "LatestProbability": 0.9254969358444214,
+  "FinalScore": 0.6845080233647978,
+  "SampleCount": 1487,
+  "Rows": 1551,
+  "Status": "ok",
+  "Error": null
+}

@@ -1,0 +1,16 @@
+{
+  "Code": "000150",
+  "Name": "두산",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.41149245491350755,
+  "MeanRecall": 0.07112262968254242,
+  "MeanF1": 0.1035902385902386,
+  "LatestProbability": 0.6610915660858154,
+  "FinalScore": 0.2720341914512675,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

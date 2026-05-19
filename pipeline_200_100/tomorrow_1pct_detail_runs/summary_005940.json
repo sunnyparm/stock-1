@@ -1,0 +1,16 @@
+{
+  "Code": "005940",
+  "Name": "NH투자증권",
+  "BestWindow": 5,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3,
+  "MeanRecall": 0.022481067898857655,
+  "MeanF1": 0.0337665477149764,
+  "LatestProbability": 0.43858304619789124,
+  "FinalScore": 0.13157491385936737,
+  "SampleCount": 1529,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

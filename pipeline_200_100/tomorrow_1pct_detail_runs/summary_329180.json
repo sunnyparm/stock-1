@@ -1,0 +1,16 @@
+{
+  "Code": "329180",
+  "Name": "HD현대중공업",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.4762788717844898,
+  "MeanRecall": 0.23256725256725255,
+  "MeanF1": 0.23567176532693773,
+  "LatestProbability": 0.4503169655799866,
+  "FinalScore": 0.21447645631185094,
+  "SampleCount": 1078,
+  "Rows": 1128,
+  "Status": "ok",
+  "Error": null
+}

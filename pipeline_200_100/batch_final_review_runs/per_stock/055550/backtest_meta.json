@@ -1,0 +1,39 @@
+{
+  "stage": "backtesting",
+  "created_at": "2026-04-28T13:48:05.056104+00:00",
+  "status": "ok",
+  "ticker": "055550",
+  "start_date": "2020-01-01",
+  "feature_group": "macd",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "MACD",
+    "MACDSignal",
+    "MACDHist"
+  ],
+  "validation_result_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\055550\\tuning_results.csv",
+  "trade_log_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\055550\\trade_log.csv",
+  "summary_output": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_runs\\per_stock\\055550\\backtest_summary.csv",
+  "config": {
+    "window": 10,
+    "period": 15,
+    "target_return": 2.0,
+    "stop_loss": -1.0,
+    "max_holding_days": 15,
+    "n_splits": 5
+  },
+  "summary": {
+    "Code": "055550",
+    "TradeCount": 486,
+    "WinRate": 0.5020576131687243,
+    "AvgTradeReturn": 0.5047653653361931,
+    "CumulativeReturn": 8.55424651947265,
+    "MaxDrawdown": -0.48601804312766705,
+    "Sharpe": 3.9618734285324813,
+    "Status": "ok"
+  }
+}

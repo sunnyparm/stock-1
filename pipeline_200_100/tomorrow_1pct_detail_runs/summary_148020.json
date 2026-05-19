@@ -1,0 +1,16 @@
+{
+  "Code": "148020",
+  "Name": "RISE 200",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.22603174603174603,
+  "MeanRecall": 0.046297781341887195,
+  "MeanF1": 0.07521303258145363,
+  "LatestProbability": 0.4166804850101471,
+  "FinalScore": 0.09418301756419832,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

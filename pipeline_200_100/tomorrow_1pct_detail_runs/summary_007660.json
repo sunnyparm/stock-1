@@ -1,0 +1,16 @@
+{
+  "Code": "007660",
+  "Name": "이수페타시스",
+  "BestWindow": 10,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.509514687100894,
+  "MeanRecall": 0.08665508511096746,
+  "MeanF1": 0.13407013563655523,
+  "LatestProbability": 0.6437220573425293,
+  "FinalScore": 0.32798584262682257,
+  "SampleCount": 1524,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

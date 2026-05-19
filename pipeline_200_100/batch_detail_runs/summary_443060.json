@@ -1,0 +1,16 @@
+{
+  "Code": "443060",
+  "Name": "HD현대마린솔루션",
+  "BestWindow": 20,
+  "BestPeriod": 10,
+  "BestTarget": 3.0,
+  "MeanPrecision": 0.7818451749734889,
+  "MeanRecall": 0.8110056925996204,
+  "MeanF1": 0.7398135108888086,
+  "LatestProbability": 0.7656651735305786,
+  "FinalScore": 0.598631621570122,
+  "SampleCount": 430,
+  "Rows": 479,
+  "Status": "ok",
+  "Error": null
+}

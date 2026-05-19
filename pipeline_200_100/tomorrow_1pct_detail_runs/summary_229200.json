@@ -1,0 +1,16 @@
+{
+  "Code": "229200",
+  "Name": "KODEX 코스닥150",
+  "BestWindow": 30,
+  "BestPeriod": 1,
+  "BestTarget": 1.0,
+  "MeanPrecision": 0.3407493368700265,
+  "MeanRecall": 0.08302192883517162,
+  "MeanF1": 0.12501563807761773,
+  "LatestProbability": 0.45313116908073425,
+  "FinalScore": 0.15440414537940006,
+  "SampleCount": 1504,
+  "Rows": 1554,
+  "Status": "ok",
+  "Error": null
+}

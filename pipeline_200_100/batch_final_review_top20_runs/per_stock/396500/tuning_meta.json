@@ -1,0 +1,48 @@
+{
+  "stage": "hyperparameter_tuning",
+  "created_at": "2026-05-03T11:46:46.379565+00:00",
+  "status": "ok",
+  "ticker": "396500",
+  "start_date": "2020-01-01",
+  "feature_group": "cci",
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "CCI20"
+  ],
+  "windows": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "periods": [
+    5,
+    10,
+    15
+  ],
+  "targets": [
+    2.0,
+    3.0,
+    5.0
+  ],
+  "n_splits": 5,
+  "top_n": 10,
+  "output_path": "C:\\Users\\KR\\Desktop\\코드_ai급등주_주식_예측\\pipeline_200_100\\batch_final_review_top20_runs\\per_stock\\396500\\tuning_results.csv",
+  "best_row": {
+    "window": 30.0,
+    "period": 10.0,
+    "target": 2.0,
+    "mean_precision": 0.8244422067400338,
+    "mean_recall": 0.44170768472284977,
+    "mean_f1": 0.44384564818680194,
+    "mean_pred_positive_rate": 0.4241610738255034,
+    "mean_actual_positive_rate": 0.7234899328859061,
+    "latest_probability": 0.9743207097053528,
+    "final_score": 0.8032711159819969,
+    "sample_count": 1096.0
+  }
+}
